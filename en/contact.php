@@ -26,6 +26,7 @@ function render_page($title, $inner_html) {
 <meta property="og:title" content="DailyScope.ai — Today’s global news signals">
 <meta property="og:description"
       content="DailyScope.ai automatically analyzes global news to highlight the most covered countries and themes.">
+
 <meta property="og:image" content="https://www.dailyscope.ai/assets/images/dailyscope-carte.jpg">
 <meta property="og:url" content="https://www.dailyscope.ai/en/contact.php">
 <meta property="og:type" content="website">
@@ -63,7 +64,8 @@ EOT;
              <div class="col order-1 order-lg-2 d-flex justify-content-center align-items-center">
                 <a href="/en/" class="logo d-table"><img src="/assets/images/logo-3-50.jpg" alt="logo"></a>
             </div>
-            <div class="col d-flex justify-content-end align-self-start order-2 order-lg-3">
+            <div class="col d-flex justify-content-end align-items-center align-self-start order-2 order-lg-3">
+              <a href="https://www.facebook.com/profile.php?id=61596516433562" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai on Facebook (opens in a new tab)" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="16" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
               <a id="lang-switch" href="#"><img src="/assets/images/flags/fra.svg" style="width: 24px;height: 16px;object-fit: cover;border-radius: 2px;border: 1px solid #ddd;vertical-align: middle;" alt="Français" title="Français" class="flag-icon"></a>
               <script>
                 const currentUrl = window.location.href;
@@ -95,14 +97,14 @@ EOT;
               <a class="nav-link active" aria-current="page" href="/en/">News</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-11-28/country_counts.html">Top Countries</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-11-29/country_counts.html">Top Countries</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-11-28/labels.html">Top Themes</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-11-29/labels.html">Top Themes</a>
             </li>
             
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-11-28/c1.html">Focus: Brazil</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-11-29/c1.html">Focus: India</a>
             </li>
             
             <li class="nav-item">
@@ -110,6 +112,9 @@ EOT;
             </li>
             <li class="nav-item">
               <a class="nav-link active" aria-current="page" href="/en/contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/en/archives">Archives</a>
             </li>
           </ul>
         </div>
@@ -126,7 +131,8 @@ EOT;
            <div class="left-footer">
               <p class="text-center"> 2025-2026 © DailyScope.ai |
                 <a href="/en/privacy.html">Privacy Policy</a> |
-                <a href="/en/terms.html">Terms of Use</a>
+                <a href="/en/terms.html">Terms of Use</a> |
+                <a href="https://www.facebook.com/profile.php?id=61596516433562" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai on Facebook (opens in a new tab)">Facebook</a>
               </p>
            </div>
      </div>
@@ -152,14 +158,14 @@ EOT;
                <a href="/en/">News </a>
             </li>
             <li>
-              <a href="/en/2026-11-28/country_counts.html">Top Countries</a>
+              <a href="/en/2026-11-29/country_counts.html">Top Countries</a>
             </li>
             <li>
-              <a href="/en/2026-11-28/labels.html">Top Themes</a>
+              <a href="/en/2026-11-29/labels.html">Top Themes</a>
             </li>
             <li>
               
-              <a href="/en/2026-11-28/c1.html">Focus: Brazil</a>
+              <a href="/en/2026-11-29/c1.html">Focus: India</a>
               
             </li>
             <li>
@@ -167,6 +173,9 @@ EOT;
             </li>
             <li>
               <a href="/en/contact.html">Contact</a>
+            </li>
+            <li>
+              <a href="/en/archives">Archives</a>
             </li>
          </ul>
       </div>
