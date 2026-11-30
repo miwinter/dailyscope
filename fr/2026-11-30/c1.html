@@ -1,0 +1,781 @@
+<!-- templates/detail.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<title>Les États-Unis dans l’actualité internationale</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/assets/images/dailyscope-favicon.png">
+<link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fontawesome-5.15.4.min.css">
+<link href="/assets/css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="/assets/css/owl.theme.default.min.css">
+
+<meta name="description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:title" content="DailyScope.ai — Today’s global news signals">
+<meta property="og:description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:image" content="https://www.dailyscope.ai/assets/images/dailyscope-carte.jpg">
+<meta property="og:url" content="https://www.dailyscope.ai/fr/2026-11-30/c1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DailyScope.ai">
+<link rel="canonical" href="https://www.dailyscope.ai/fr/2026-11-30/c1">
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        page_lang: 'fr',
+        page_type: 'country_focus',
+        
+        
+        
+});
+    (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KL7V4FQH');
+</script>
+
+<link rel="stylesheet" href="/assets/css/pp_detailpage.css">
+<script src="/assets/js/anychart-custom-build.js"></script>
+<script src="/assets/js/world.js"></script>
+ 
+</head>
+<body>
+
+<header>  
+  <div class="middle-section py-2" style="background-color:#244855;">
+      <div class="container">
+        <div class="row row-cols-1 row-cols-lg-3 align-items-center">
+            <div class="col order-3 order-lg-1"><!-- vide --></div>
+             <div class="col order-1 order-lg-2 d-flex justify-content-center align-items-center">
+                <a href="/fr/" class="logo d-table"><img src="/assets/images/logo-3-50.jpg" alt="logo"></a>
+            </div>
+            <div class="col d-flex justify-content-end align-items-center align-self-start order-2 order-lg-3">
+              <a href="https://www.facebook.com/profile.php?id=61596516433562" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="16" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+              <a id="lang-switch" href="#"><img src="/assets/images/flags/gbr.svg" style="width: 24px;height: 16px;object-fit: cover;border-radius: 2px;border: 1px solid #ddd;vertical-align: middle;" alt="English" title="English" class="flag-icon"></a>
+              <script>
+                const currentUrl = window.location.href;
+                const englishUrl = currentUrl.replace('/fr', '/en');
+                document.getElementById('lang-switch').setAttribute('href', englishUrl);
+              </script>                 
+            </div>
+        </div>
+      </div>
+
+  </div>
+</header>
+
+<div class="main-menu">
+  <nav class="navbar navbar-expand-lg navbar-light">
+
+    <div id="menu-id">
+      <div class="container">
+        <a class="navbar-brand d-block d-none" href="/fr/">Navbar</a>
+        <button class="navbar-toggler float-start" type="button" data-bs-toggle="offcanvas" href="#mobilemenu" role="button" aria-controls="offcanvasExample">
+          <span>
+            <i class="fas fa-bars"></i>
+          </span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/">Actus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-11-30/country_counts.html">Pays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-11-30/labels.html">Thèmes</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-11-30/c1.html">Focus : États-Unis</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/about.html">A Propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/fr/archives">Archives</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- Total Body  --> 
+<div class="header">
+    <div class="header-inner">
+        <div class="header-content">
+            <h1>Les États-Unis dans l’actualité internationale</h1>
+            <span style="font-style:italic;font-size:12px;line-height:12px;display:inline-block;">
+            Synthèse des articles sur les États-Unis dans la presse internationale du <b>2026-11-30</b>,
+            au travers de <b>72 articles</b> collectés.
+            </span><br><br>
+            
+            <div class="en-bref-box">
+                <span class="en-bref-title">En bref</span>
+                <ul class="en-bref-list">
+                    
+                        <li>Les démocrates ont obtenu la majorité à la Chambre des représentants et au Sénat lors des élections de mi-mandat de 2026, affaiblissant Trump et provoquant des conflits internes au sein du parti.</li>
+                    
+                        <li>L’armée américaine a frappé des drones iraniens dans un contexte de tensions entre les États-Unis et l’Iran ; SpaceX et des responsables américains ont démenti les affirmations selon lesquelles l’Iran aurait utilisé Starlink lors d’attaques.</li>
+                    
+                        <li>Le PDG de Nvidia, Huang, a été réintégré après des accusations d’espionnage ; les États-Unis sont confrontés à des problèmes d’immigration, de cybersécurité et de catastrophes qui affectent la gouvernance et la sécurité.</li>
+                    
+                    </ul>
+            </div>
+            </div>
+            
+            <div class="article-summary" style="margin-top: 20px;">
+                <img src="/illustrations/2026-11-30/2026-11-30-c1.webp" alt="Les États-Unis dans l’actualité internationale" class="main-image">
+                <p style="margin:0" class="chapitre">Les États-Unis sont confrontés à d’importants bouleversements politiques à la suite des élections de mi-mandat de 2026, au cours desquelles les démocrates ont obtenu la majorité à la Chambre des représentants et au Sénat, infligeant un revers historique à Donald Trump et alimentant les divisions entre factions au sein du parti. Parallèlement, les tensions entre les États-Unis et l’Iran restent vives, comme l’illustrent notamment les frappes contre des drones iraniens dans le détroit d’Ormuz et des informations controversées faisant état de l’utilisation présumée par l’Iran des services satellitaires Starlink de SpaceX dans le cadre d’opérations militaires, ce que SpaceX et des responsables américains ont démenti. En outre, des enjeux cruciaux, notamment les restrictions à l’immigration, les préoccupations en matière de cybersécurité et les difficultés de gouvernance des entreprises — en particulier celles concernant Nvidia et son PDG Jensen Huang — témoignent des défis persistants, sur les plans intérieur et international, qui influent sur la gouvernance, la sécurité et la compétitivité technologique des États-Unis.</p>
+            </div>
+            <h2>Les pays qui parlent des États-Unis</h2>
+        </div>
+    </div>
+
+<div class="map-section">
+    <div id="map-container"></div>
+</div>
+
+<div class="content-wrapper">
+  <div class="clusters-container">
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #72e5ac; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Élections de mi-mandat et conséquences politiques</h3>
+        <p class="cluster-description">Les démocrates ont obtenu la majorité à la Chambre des représentants et au Sénat, infligeant un désaveu politique à l’ancien président Donald Trump et modifiant l’équilibre des pouvoirs à Washington. Cette victoire a déclenché des querelles entre factions au sein du Parti démocrate et pose des défis pour l’avenir du Parti républicain, notamment en ce qui concerne le mouvement MAGA. Trump et ses alliés ont réagi publiquement : Trump et d’autres ont célébré des résultats électoraux étrangers conformes à leurs opinions politiques, tandis que certains partisans ont pris leurs distances avec lui.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cpv.svg" alt="Cap-Vert" title="Cap-Vert" class="flag-icon">
+                            <a href="https://www.anacao.cv/categoria/mundo/" target="_blank" class="article-link">Trump essuie une défaite historique alors que les démocrates remportent la Chambre des représentants et le Sénat des États-Unis</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ltu.svg" alt="Lituanie" title="Lituanie" class="flag-icon">
+                            <a href="https://www.delfi.lt/news/daily/world/" target="_blank" class="article-link">Médias : Trump s’est heurté à Hegseth</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/aut.svg" alt="Autriche" title="Autriche" class="flag-icon">
+                            <a href="https://kurier.at/politik/ausland" target="_blank" class="article-link">États-Unis : après la victoire des démocrates, une lutte entre factions éclate</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/nzl.svg" alt="Nouvelle-Zélande" title="Nouvelle-Zélande" class="flag-icon">
+                            <a href="https://www.nzherald.co.nz/world/" target="_blank" class="article-link">Le Parti républicain confronté à une « guerre civile » sur l’avenir du mouvement MAGA après la débâcle des élections de mi-mandat</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bra.svg" alt="Brésil" title="Brésil" class="flag-icon">
+                            <a href="https://oglobo.globo.com/mundo/" target="_blank" class="article-link">La défaite électorale déclenche une « guerre civile » parmi les alliés de Trump ; même Musk prend ses distances : « Je ne suis pas MAGA »</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cod.svg" alt="République démocratique du Congo" title="République démocratique du Congo" class="flag-icon">
+                            <a href="https://lesechos-congobrazza.com/le-monde" target="_blank" class="article-link">États-Unis – Élections de mi-mandat de 2026 : un véritable désaveu pour Donald Trump, alors que les démocrates remportent la majorité au Sénat et à la Chambre des représentants</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cpv.svg" alt="Cap-Vert" title="Cap-Vert" class="flag-icon">
+                            <a href="https://www.anacao.cv/categoria/mundo/" target="_blank" class="article-link">États-Unis : environ 210 millions d’électeurs votent aux élections de mi-mandat</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/nor.svg" alt="Norvège" title="Norvège" class="flag-icon">
+                            <a href="https://www.aftenposten.no/verden" target="_blank" class="article-link">Trump : Il a fait un travail épouvantable, il mérite de perdre</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mli.svg" alt="Mali" title="Mali" class="flag-icon">
+                            <a href="https://www.maliweb.net/international" target="_blank" class="article-link">Espagne : Trump affirme que la défaite de Pedro Sánchez est une « excellente nouvelle »</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bih.svg" alt="Bosnie-Herzégovine" title="Bosnie-Herzégovine" class="flag-icon">
+                            <a href="https://avaz.ba/vijesti" target="_blank" class="article-link">Trump s&#39;est réjoui de la défaite de Sánchez en Espagne : « Il a fait un travail terrible, c&#39;est une excellente nouvelle »</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/blr.svg" alt="Biélorussie" title="Biélorussie" class="flag-icon">
+                            <a href="https://www.belta.by/" target="_blank" class="article-link">Trump voit des progrès alors que l’Ukraine accepte un cessez-le-feu le long de la ligne de front</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bel.svg" alt="Belgique" title="Belgique" class="flag-icon">
+                            <a href="https://www.lavenir.net/actu/monde/" target="_blank" class="article-link">Guerre en Ukraine : Zelensky estime que Washington ne fait pas suffisamment pression sur Moscou pendant les pourparlers de paix</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/arm.svg" alt="Arménie" title="Arménie" class="flag-icon">
+                            <a href="https://www.panarmenian.net/arm/world/" target="_blank" class="article-link">Trump exhorte Poutine à mettre fin à l’agression militaire en Europe</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bel.svg" alt="Belgique" title="Belgique" class="flag-icon">
+                            <a href="https://www.lalibre.be/international" target="_blank" class="article-link">Donald Trump lâché par l’un de ses soutiens les plus indéfectibles : « C’est un traître »</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/srb.svg" alt="Serbie" title="Serbie" class="flag-icon">
+                            <a href="https://www.politika.rs/scc/svet" target="_blank" class="article-link">Trump salue la défaite de Sanchez en Espagne : « Une excellente nouvelle »</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/vnm.svg" alt="Viêt Nam" title="Viêt Nam" class="flag-icon">
+                            <a href="https://tuoitre.vn/the-gioi.htm" target="_blank" class="article-link">Trump s&#39;exprime sur l&#39;acceptation par l&#39;Ukraine d&#39;un cessez-le-feu le long de la ligne de front</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #7279e5; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Tensions entre les États-Unis et l’Iran et incidents militaires</h3>
+        <p class="cluster-description">L’armée américaine a mené des frappes contre des drones iraniens dans le stratégique détroit d’Ormuz, sur fond de préoccupations accrues en matière de sécurité régionale. Des informations ont fait état de l’utilisation par l’Iran des services satellitaires Starlink lors d’attaques contre les forces américaines, des allégations vigoureusement démenties par SpaceX et contestées par des responsables américains de la défense, mettant en évidence la complexité de l’environnement informationnel entourant le conflit. Les positions diplomatiques restent tendues, l’Iran mobilisant des forces près des frontières américaines, tandis que les appels à la négociation se poursuivent parallèlement au maintien de la préparation militaire.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/are.svg" alt="Émirats arabes unis" title="Émirats arabes unis" class="flag-icon">
+                            <a href="https://gulfnews.com/world" target="_blank" class="article-link">EN DIRECT : les États-Unis frappent un drone maritime iranien dans le détroit d’Ormuz</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/afg.svg" alt="Afghanistan" title="Afghanistan" class="flag-icon">
+                            <a href="https://www.pajhwok.com/en/world-news" target="_blank" class="article-link">Les Gardiens de la révolution islamique iraniens revendiquent la destruction d’un radar américain à Bahreïn</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kaz.svg" alt="Kazakhstan" title="Kazakhstan" class="flag-icon">
+                            <a href="https://tengrinews.kz/news/" target="_blank" class="article-link">L’Iran se prépare à une éventuelle opération terrestre américaine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/omn.svg" alt="Oman" title="Oman" class="flag-icon">
+                            <a href="https://timesofoman.com/category/world" target="_blank" class="article-link">La société SpaceX d’Elon Musk dément un rapport selon lequel l’Iran aurait utilisé Starlink contre les forces américaines</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/aut.svg" alt="Autriche" title="Autriche" class="flag-icon">
+                            <a href="https://www.diepresse.com/ausland" target="_blank" class="article-link">L&#39;armée américaine détruit un drone iranien présumé dans le détroit d&#39;Ormuz</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/nor.svg" alt="Norvège" title="Norvège" class="flag-icon">
+                            <a href="https://www.vg.no/nyheter/utenriks" target="_blank" class="article-link">Washington Post : l’Iran a utilisé Starlink lors d’une attaque contre les États-Unis</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/aze.svg" alt="Azerbaïdjan" title="Azerbaïdjan" class="flag-icon">
+                            <a href="https://en.trend.az/world/" target="_blank" class="article-link">Le ministre iranien des Affaires étrangères évoque les perspectives de pourparlers avec les États-Unis</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/swe.svg" alt="Suède" title="Suède" class="flag-icon">
+                            <a href="https://www.dn.se/varlden/" target="_blank" class="article-link">L’Iran accusé d’avoir attaqué les États-Unis avec Starlink</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/guy.svg" alt="Guyana" title="Guyana" class="flag-icon">
+                            <a href="https://www.stabroeknews.com/news/world/" target="_blank" class="article-link">Trump exige que d’autres pays aident à sécuriser le détroit d’Ormuz, vital, tandis que l’Iran promet de résister</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/deu.svg" alt="Allemagne" title="Allemagne" class="flag-icon">
+                            <a href="https://www.welt.de/politik/ausland/" target="_blank" class="article-link">Rapport de Hegseth : l’Iran a utilisé Starlink lors d’attaques contre les troupes américaines</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/est.svg" alt="Estonie" title="Estonie" class="flag-icon">
+                            <a href="https://www.delfi.ee/kategooria/123/maailm" target="_blank" class="article-link">L’Iran a utilisé Starshield pour mener des attaques contre les États-Unis ; SpaceX le dément.</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/uzb.svg" alt="Ouzbékistan" title="Ouzbékistan" class="flag-icon">
+                            <a href="https://kun.uz/news/category/jahon" target="_blank" class="article-link">L’Iran a utilisé Starlink pour attaquer les forces américaines – selon des informations de presse</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ben.svg" alt="Bénin" title="Bénin" class="flag-icon">
+                            <a href="https://lanouvelletribune.info/rubrique/politique/" target="_blank" class="article-link">L’Iran affirme que les États-Unis construisent des bases au Kenya pour contrer ses missiles</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cpv.svg" alt="Cap-Vert" title="Cap-Vert" class="flag-icon">
+                            <a href="https://expressodasilhas.cv/mundo" target="_blank" class="article-link">La marine iranienne prépare des opérations pour briser le blocus naval américain</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bhr.svg" alt="Bahreïn" title="Bahreïn" class="flag-icon">
+                            <a href="https://akhbar-alkhaleej.com/news/section/WORL" target="_blank" class="article-link">L’Iran a utilisé Starlink lors d’attaques contre les forces américaines</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/che.svg" alt="Suisse" title="Suisse" class="flag-icon">
+                            <a href="https://www.nzz.ch/international" target="_blank" class="article-link">Sous la pression des États-Unis : Israël approuve l’envoi d’une force de maintien de la paix à Gaza</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kwt.svg" alt="Koweït" title="Koweït" class="flag-icon">
+                            <a href="https://www.aljarida.com/%D8%AF%D9%88%D9%84%D9%8A%D8%A7%D8%AA" target="_blank" class="article-link">L&#39;armée américaine affirme avoir détruit un navire iranien sans équipage dans le détroit d&#39;Ormuz</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/sau.svg" alt="Arabie Saoudite" title="Arabie Saoudite" class="flag-icon">
+                            <a href="https://saudigazette.com.sa/World" target="_blank" class="article-link">Le Pentagone conteste un rapport sur l’utilisation de Starlink par l’Iran dans des opérations militaires contre les forces américaines</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/lbn.svg" alt="Liban" title="Liban" class="flag-icon">
+                            <a href="https://www.annahar.com/International" target="_blank" class="article-link">Guerre en Iran : Téhéran s’en tient au plan de négociation tandis que Washington dégage les voies de navigation dans le détroit d’Ormuz</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/aut.svg" alt="Autriche" title="Autriche" class="flag-icon">
+                            <a href="https://www.diepresse.com/ausland" target="_blank" class="article-link">L’Iran aurait utilisé le réseau Starlink d’Elon Musk lors d’attaques contre les troupes américaines</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bih.svg" alt="Bosnie-Herzégovine" title="Bosnie-Herzégovine" class="flag-icon">
+                            <a href="https://balkans.aljazeera.net/news/" target="_blank" class="article-link">L’Iran a-t-il utilisé le système Starlink de Musk lors d’attaques contre les forces américaines</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kwt.svg" alt="Koweït" title="Koweït" class="flag-icon">
+                            <a href="https://www.aljarida.com/%D8%AF%D9%88%D9%84%D9%8A%D8%A7%D8%AA" target="_blank" class="article-link">Trump n’exclut pas que l’Iran utilise Starlink pour lancer des attaques</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/isr.svg" alt="Israël" title="Israël" class="flag-icon">
+                            <a href="https://www.jpost.com/International" target="_blank" class="article-link">Trump affirme que l’utilisation de Starlink par l’Iran lors d’attaques contre les forces américaines était « possible »</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mng.svg" alt="Mongolie" title="Mongolie" class="flag-icon">
+                            <a href="https://news.mn/angilal/delhii/" target="_blank" class="article-link">SpaceX dément que l’Iran ait utilisé Starlink pour mener une attaque</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kor.svg" alt="Corée du Sud" title="Corée du Sud" class="flag-icon">
+                            <a href="https://www.koreaherald.com/World" target="_blank" class="article-link">SpaceX affirme que le rapport selon lequel l’Iran aurait utilisé Starlink pour attaquer les forces américaines est manifestement faux</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/svk.svg" alt="Slovaquie" title="Slovaquie" class="flag-icon">
+                            <a href="https://spravy.pravda.sk/svet/" target="_blank" class="article-link">Les États-Unis ont secrètement livré des milliers de terminaux Starlink à l’Iran ; Musk a appris plus tard une mauvaise nouvelle</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #e572b8; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Technologie, direction d’entreprise et examen sécuritaire</h3>
+        <p class="cluster-description">Le PDG de Nvidia, Jensen Huang, a été rétabli dans ses fonctions à la suite de bouleversements internes liés à des allégations d’espionnage et de contrebande de puces, suscitant un examen bipartisan et des auditions au Congrès dans un contexte de tensions technologiques plus larges entre les États-Unis et la Chine. La Maison-Blanche a publiquement défendu Huang malgré la poursuite des enquêtes. Parallèlement, les allégations concernant l’utilisation de technologies satellitaires dans des conflits militaires se situent également à l’intersection des secteurs des technologies privées et de la sécurité, illustrant l’imbrication de la direction d’entreprise, de la sécurité nationale et de la géopolitique.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/hun.svg" alt="Hongrie" title="Hongrie" class="flag-icon">
+                            <a href="https://magyarnemzet.hu/" target="_blank" class="article-link">Elon Musk utilise les satellites de SpaceX pour cibler l’Iran ; SpaceX annonce des licenciements</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/alb.svg" alt="Albanie" title="Albanie" class="flag-icon">
+                            <a href="http://www.gsh.al/category/bota/" target="_blank" class="article-link">Nvidia reconduit Jensen Huang au poste de PDG après un vote unanime du conseil d’administration</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/tha.svg" alt="Thaïlande" title="Thaïlande" class="flag-icon">
+                            <a href="https://www.bangkokpost.com/world" target="_blank" class="article-link">Puces, Chine, espionnage : le patron de Nvidia devra répondre aux questions du Congrès américain</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pak.svg" alt="Pakistan" title="Pakistan" class="flag-icon">
+                            <a href="https://www.thenews.com.pk/latest/category/world" target="_blank" class="article-link">La Maison-Blanche défend Jensen Huang alors que Nvidia fait face à des questions sur des puces manquantes</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ken.svg" alt="Kenya" title="Kenya" class="flag-icon">
+                            <a href="https://nation.africa/kenya/news/world" target="_blank" class="article-link">La maîtresse de Jensen Huang était-elle une espionne chinoise ? Le FBI, la CIA et Rubio ne sont pas d’accord</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/plw.svg" alt="Palaos" title="Palaos" class="flag-icon">
+                            <a href="https://islandtimes.org/category/world-news/" target="_blank" class="article-link">Les actions de Nvidia s’envolent après le retour de Jensen Huang au poste de directeur général</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mys.svg" alt="Malaisie" title="Malaisie" class="flag-icon">
+                            <a href="https://www.malaymail.com/news/world" target="_blank" class="article-link">SpaceX rejette les allégations selon lesquelles Starlink aurait facilité des frappes iraniennes contre des cibles américaines</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ken.svg" alt="Kenya" title="Kenya" class="flag-icon">
+                            <a href="https://nation.africa/kenya/news/world" target="_blank" class="article-link">OpenAI contre-attaque Apple pour vol de secrets commerciaux</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/hkg.svg" alt="Hong Kong (Chine)" title="Hong Kong (Chine)" class="flag-icon">
+                            <a href="https://www.scmp.com/news/world" target="_blank" class="article-link">SpaceX dément que l’Iran ait utilisé le réseau Starlink de Musk lors d’attaques contre les forces américaines</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mlt.svg" alt="Malte" title="Malte" class="flag-icon">
+                            <a href="https://www.maltatoday.com.mt/news/world/" target="_blank" class="article-link">Nvidia rétablit Jensen Huang dans ses fonctions de PDG dans un revirement après le scandale d’espionnage</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kor.svg" alt="Corée du Sud" title="Corée du Sud" class="flag-icon">
+                            <a href="https://www.chosun.com/international/" target="_blank" class="article-link">Audition de Jensen Huang cette semaine : les démocrates et républicains américains se préparent à un examen rigoureux</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pak.svg" alt="Pakistan" title="Pakistan" class="flag-icon">
+                            <a href="https://www.thenews.com.pk/latest/category/world" target="_blank" class="article-link">Ro Khanna demande des explications à Jensen Huang au sujet d’une prétendue contrebande de puces d’IA vers la Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/phl.svg" alt="Philippines" title="Philippines" class="flag-icon">
+                            <a href="https://www.philstar.com/world" target="_blank" class="article-link">Trump insiste sur le fait que le PDG de Nvidia ne représente pas une menace pour la sécurité</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #e5d272; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Questions de sécurité intérieure, d’immigration et de sécurité publique</h3>
+        <p class="cluster-description">Les États-Unis ont été confrontés à des difficultés liées au contrôle de l’immigration, notamment à la suspension de demandes de visa et à des détentions suscitant l’attention des défenseurs des droits humains. Des opérations des forces de l’ordre ont ciblé des délinquants violents afin de renforcer la sécurité publique. Des catastrophes naturelles, comme une série de séismes en Californie et en Alaska, ont entraîné des interventions d’urgence et des perturbations des déplacements, tandis que des cyberincidents ont suscité des inquiétudes concernant la sécurité des infrastructures militaires. Ces enjeux reflètent les complexités intérieures persistantes qui influencent les politiques sociales et de sécurité.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pry.svg" alt="Paraguay" title="Paraguay" class="flag-icon">
+                            <a href="https://www.ultimahora.com/mundo" target="_blank" class="article-link">Vidéo : Un séisme de magnitude 5,0 secoue le sud de la Californie et contraint un avion à interrompre son atterrissage.</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kgz.svg" alt="Kirghizistan" title="Kirghizistan" class="flag-icon">
+                            <a href="http://www.kabar.kg/" target="_blank" class="article-link">La délivrance de visas aux demandeurs dont la demande a été approuvée aux États-Unis a fortement diminué</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/uzb.svg" alt="Ouzbékistan" title="Ouzbékistan" class="flag-icon">
+                            <a href="https://kun.uz/news/category/jahon" target="_blank" class="article-link">Une prisonnière enceinte s&#39;évade aux États-Unis</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kna.svg" alt="Saint-Christophe-et-Niévès" title="Saint-Christophe-et-Niévès" class="flag-icon">
+                            <a href="https://www.thestkittsnevisobserver.com/category/regional-intl-news/" target="_blank" class="article-link">L’ICE arrête des pédocriminels, des braqueurs et des trafiquants de drogue le jour de Thanksgiving</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/are.svg" alt="Émirats arabes unis" title="Émirats arabes unis" class="flag-icon">
+                            <a href="https://gulfnews.com/world" target="_blank" class="article-link">Des milliers de voyageurs confrontés à des retards de vols pendant le week-end férié aux États-Unis</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/twn.svg" alt="TWN" title="TWN" class="flag-icon">
+                            <a href="https://www.taipeitimes.com/News/world" target="_blank" class="article-link">Un séisme de magnitude 5,0 frappe Los Angeles</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mli.svg" alt="Mali" title="Mali" class="flag-icon">
+                            <a href="https://bamada.net/category/international" target="_blank" class="article-link">Plus de 800 000 foyers priv e9s d e9lectricit e9 aux 0cats-Unis alors que les d e9placements pour Thanksgiving sont perturb e9s</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ca-qc.svg" alt="CA-QC" title="CA-QC" class="flag-icon">
+                            <a href="https://www.journaldequebec.com/actualite/monde" target="_blank" class="article-link">L’armée américaine affirme que ses systèmes informatiques sont sécurisés après une éventuelle cyberattaque</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cyp.svg" alt="Chypre" title="Chypre" class="flag-icon">
+                            <a href="https://www.philenews.com/kosmos/" target="_blank" class="article-link">Horreur en Californie : une mère et son compagnon ont maltraité à mort un garçon de deux ans</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/lca.svg" alt="Sainte-Lucie" title="Sainte-Lucie" class="flag-icon">
+                            <a href="https://www.thevoiceslu.com/category/news/" target="_blank" class="article-link">Deux ressortissants américains arrêtés pour possession illégale de munitions à l’aéroport international de Hewanorra</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/lca.svg" alt="Sainte-Lucie" title="Sainte-Lucie" class="flag-icon">
+                            <a href="https://stluciatimes.com/category/world/" target="_blank" class="article-link">Un immigré haïtien de 20 ans meurt dans un contexte d’incertitude concernant l’immigration aux États-Unis</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pan.svg" alt="Panama" title="Panama" class="flag-icon">
+                            <a href="https://www.laestrella.com.pa/mundo" target="_blank" class="article-link">Un séisme de magnitude 5 frappe le sud de la Californie, près de Los Angeles</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/gtm.svg" alt="Guatemala" title="Guatemala" class="flag-icon">
+                            <a href="https://www.prensalibre.com/internacional/" target="_blank" class="article-link">Près de 100 répliques secouent le sud de la Californie après un séisme de magnitude 5</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/fin.svg" alt="Finlande" title="Finlande" class="flag-icon">
+                            <a href="https://www.hs.fi/ulkomaat/" target="_blank" class="article-link">États-Unis | Une Finlandaise détenue pendant des semaines dans un centre de détention de l’ICE en Californie</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/slv.svg" alt="Salvador" title="Salvador" class="flag-icon">
+                            <a href="https://www.elsalvador.com/category/noticias/internacional/" target="_blank" class="article-link">Un puissant séisme de magnitude 5 secoue le sud de la Californie</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ton.svg" alt="Tonga" title="Tonga" class="flag-icon">
+                            <a href="https://tongaindependent.com/politics/" target="_blank" class="article-link">Militarisation ou deux poids, deux mesures ? Les tensions dans le Pacifique mettent la politique occidentale à l’épreuve</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/col.svg" alt="Colombie" title="Colombie" class="flag-icon">
+                            <a href="https://www.eltiempo.com/mundo" target="_blank" class="article-link">Les États-Unis menacent de supprimer Medicare aux immigrés en situation régulière : qui serait concerné par la loi de Trump qui pourrait laisser 300 000 personnes sans assurance maladie ?</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+  </div>
+</div>
+
+<script>
+    anychart.onDocumentReady(function() {
+        var map = anychart.map();
+        var credits = map.credits();
+        credits.enabled(false);
+        map.geoData('anychart.maps.world');
+        map.interactivity().selectionMode('none');
+        
+        // Configurer les régions non couvertes
+        map.unboundRegions()
+            .enabled(true)
+            .fill('#f0f0f0')
+            .stroke({
+                color: '#000000',
+                thickness: 0.5,
+                lineJoin: 'round'
+            });
+        map.padding([0, 0, 0, 0]);
+            
+          // Construire les données des séries dynamiquement à partir des clusters
+        var seriesData = [
+        
+            {
+                name: "\u00c9lections de mi-mandat et cons\u00e9quences politiques",
+                color: "#72e5ac",
+                data: [ {"id": "AM"},  {"id": "BE"},  {"id": "BR"},  {"id": "BY"},  {"id": "CD"},  {"id": "LT"},  {"id": "NZ"},  {"id": "RS"},  {"id": "VN"} ]
+            },
+        
+            {
+                name: "Tensions entre les \u00c9tats-Unis et l\u2019Iran et incidents militaires",
+                color: "#7279e5",
+                data: [ {"id": "AF"},  {"id": "AZ"},  {"id": "BH"},  {"id": "BJ"},  {"id": "CH"},  {"id": "DE"},  {"id": "EE"},  {"id": "GY"},  {"id": "IL"},  {"id": "KW"},  {"id": "KZ"},  {"id": "LB"},  {"id": "MN"},  {"id": "OM"},  {"id": "SA"},  {"id": "SE"},  {"id": "SK"} ]
+            },
+        
+            {
+                name: "Technologie, direction d\u2019entreprise et examen s\u00e9curitaire",
+                color: "#e572b8",
+                data: [ {"id": "AL"},  {"id": "HK"},  {"id": "HU"},  {"id": "KE"},  {"id": "MT"},  {"id": "MY"},  {"id": "PH"},  {"id": "PK"},  {"id": "PW"},  {"id": "TH"} ]
+            },
+        
+            {
+                name: "Questions de s\u00e9curit\u00e9 int\u00e9rieure, d\u2019immigration et de s\u00e9curit\u00e9 publique",
+                color: "#e5d272",
+                data: [ {"id": "CO"},  {"id": "CY"},  {"id": "FI"},  {"id": "GT"},  {"id": "KG"},  {"id": "KN"},  {"id": "LC"},  {"id": "PA"},  {"id": "PY"},  {"id": "SV"},  {"id": "TO"},  {"id": "TW"} ]
+            }
+        
+        
+            ,
+            {
+                name: "Plusieurs points de vue : \n- \u00c9lections de mi-mandat et cons\u00e9quences politiques\n- Tensions entre les \u00c9tats-Unis et l\u2019Iran et incidents militaires",
+                color: "#AAAAAA",
+                data: [{"id": "AT"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- \u00c9lections de mi-mandat et cons\u00e9quences politiques\n- Tensions entre les \u00c9tats-Unis et l\u2019Iran et incidents militaires",
+                color: "#AAAAAA",
+                data: [{"id": "BA"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- \u00c9lections de mi-mandat et cons\u00e9quences politiques\n- Tensions entre les \u00c9tats-Unis et l\u2019Iran et incidents militaires",
+                color: "#AAAAAA",
+                data: [{"id": "CV"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- \u00c9lections de mi-mandat et cons\u00e9quences politiques\n- Questions de s\u00e9curit\u00e9 int\u00e9rieure, d\u2019immigration et de s\u00e9curit\u00e9 publique",
+                color: "#AAAAAA",
+                data: [{"id": "ML"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- \u00c9lections de mi-mandat et cons\u00e9quences politiques\n- Tensions entre les \u00c9tats-Unis et l\u2019Iran et incidents militaires",
+                color: "#AAAAAA",
+                data: [{"id": "NO"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Tensions entre les \u00c9tats-Unis et l\u2019Iran et incidents militaires\n- Questions de s\u00e9curit\u00e9 int\u00e9rieure, d\u2019immigration et de s\u00e9curit\u00e9 publique",
+                color: "#AAAAAA",
+                data: [{"id": "AE"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Tensions entre les \u00c9tats-Unis et l\u2019Iran et incidents militaires\n- Technologie, direction d\u2019entreprise et examen s\u00e9curitaire",
+                color: "#AAAAAA",
+                data: [{"id": "KR"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Tensions entre les \u00c9tats-Unis et l\u2019Iran et incidents militaires\n- Questions de s\u00e9curit\u00e9 int\u00e9rieure, d\u2019immigration et de s\u00e9curit\u00e9 publique",
+                color: "#AAAAAA",
+                data: [{"id": "UZ"}]
+            }
+        
+        ];
+        
+        // Créer une série pour chaque cluster
+        seriesData.forEach(function(seriesInfo) {
+            var series = map.choropleth(seriesInfo.data);
+            series.name(seriesInfo.name);
+            series.geoIdField('id');
+            series.fill(seriesInfo.color);
+            series.stroke('#000000', 0.5, 'round');
+            
+            // Configuration du hover
+            series.hovered()
+                .fill(anychart.color.lighten(seriesInfo.color, 0.2));
+            
+            // Configuration des tooltips
+            series.tooltip().format(function() {
+                // this.series.name() donne le titre du cluster, this.getData('name') le code pays
+                return this.series.name()
+            });
+        });
+        
+        // Désactiver la légende
+        map.legend(false);
+        
+        // Rendre la carte
+        map.container('map-container');
+        map.draw();
+    });
+
+    function toggleSources(button) {
+        var content = button.nextElementSibling;
+        var isHidden = content.classList.contains('hidden');
+        
+        content.classList.toggle('hidden');
+        button.innerHTML = isHidden ? 'Masquer les sources ▲' : 'Montrer les sources ▼';
+    }
+</script>
+
+ <footer class="mt-5">
+  <div class="container">
+     <div class="row">
+           <div class="left-footer">
+              <p class="text-center"> 2025-2026 © DailyScope.ai |
+                <a href="/fr/privacy.html">Politique de confidentialité</a> |
+                <a href="/fr/terms.html">Mentions légales</a> |
+                <a href="https://www.facebook.com/profile.php?id=61596516433562" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)">Facebook</a>
+              </p>
+           </div>
+     </div>
+  </div>
+</footer>
+
+
+<!-- mobile menu -->
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobilemenu" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="head-contact">
+      <a href="/fr/" class="logo-side">
+      <img src="/assets/images/logo-3-50.png" alt="logo">
+      </a>
+      
+      <div class="mobile-menu-sec mt-3">
+         <ul class="list-unstyled">
+            <li>
+               <a href="/fr/">Actus </a>
+            </li>
+            <li>
+              <a href="/fr/2026-11-30/country_counts.html">Pays</a>
+            </li>
+            <li>
+              <a href="/fr/2026-11-30/labels.html">Thèmes</a>
+            </li>
+            <li>
+              
+              <a href="/fr/2026-11-30/c1.html">Focus : États-Unis</a>
+              
+            </li>
+            <li>
+              <a href="/fr/about.html">A Propos</a>
+            </li>
+            <li>
+              <a href="/fr/contact.html">Contact</a>
+            </li>
+            <li>
+              <a href="/fr/archives">Archives</a>
+            </li>
+         </ul>
+      </div>
+   </div>
+  </div>
+</div>
+
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
