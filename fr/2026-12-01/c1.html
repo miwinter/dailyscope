@@ -1,0 +1,713 @@
+<!-- templates/detail.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<title>La Chine dans l’actualité internationale</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/assets/images/dailyscope-favicon.png">
+<link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fontawesome-5.15.4.min.css">
+<link href="/assets/css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="/assets/css/owl.theme.default.min.css">
+
+<meta name="description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:title" content="DailyScope.ai — Today’s global news signals">
+<meta property="og:description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:image" content="https://www.dailyscope.ai/assets/images/dailyscope-carte.jpg">
+<meta property="og:url" content="https://www.dailyscope.ai/fr/2026-12-01/c1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DailyScope.ai">
+<link rel="canonical" href="https://www.dailyscope.ai/fr/2026-12-01/c1">
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        page_lang: 'fr',
+        page_type: 'country_focus',
+        
+        
+        
+});
+    (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KL7V4FQH');
+</script>
+
+<link rel="stylesheet" href="/assets/css/pp_detailpage.css">
+<script src="/assets/js/anychart-custom-build.js"></script>
+<script src="/assets/js/world.js"></script>
+ 
+</head>
+<body>
+
+<header>  
+  <div class="middle-section py-2" style="background-color:#244855;">
+      <div class="container">
+        <div class="row row-cols-1 row-cols-lg-3 align-items-center">
+            <div class="col order-3 order-lg-1"><!-- vide --></div>
+             <div class="col order-1 order-lg-2 d-flex justify-content-center align-items-center">
+                <a href="/fr/" class="logo d-table"><img src="/assets/images/logo-3-50.jpg" alt="logo"></a>
+            </div>
+            <div class="col d-flex justify-content-end align-items-center align-self-start order-2 order-lg-3">
+              <a href="https://www.facebook.com/profile.php?id=61596516433562" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="16" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+              <a id="lang-switch" href="#"><img src="/assets/images/flags/gbr.svg" style="width: 24px;height: 16px;object-fit: cover;border-radius: 2px;border: 1px solid #ddd;vertical-align: middle;" alt="English" title="English" class="flag-icon"></a>
+              <script>
+                const currentUrl = window.location.href;
+                const englishUrl = currentUrl.replace('/fr', '/en');
+                document.getElementById('lang-switch').setAttribute('href', englishUrl);
+              </script>                 
+            </div>
+        </div>
+      </div>
+
+  </div>
+</header>
+
+<div class="main-menu">
+  <nav class="navbar navbar-expand-lg navbar-light">
+
+    <div id="menu-id">
+      <div class="container">
+        <a class="navbar-brand d-block d-none" href="/fr/">Navbar</a>
+        <button class="navbar-toggler float-start" type="button" data-bs-toggle="offcanvas" href="#mobilemenu" role="button" aria-controls="offcanvasExample">
+          <span>
+            <i class="fas fa-bars"></i>
+          </span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/">Actus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-01/country_counts.html">Pays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-01/labels.html">Thèmes</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-01/c1.html">Focus : Chine</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/about.html">A Propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/fr/archives">Archives</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- Total Body  --> 
+<div class="header">
+    <div class="header-inner">
+        <div class="header-content">
+            <h1>La Chine dans l’actualité internationale</h1>
+            <span style="font-style:italic;font-size:12px;line-height:12px;display:inline-block;">
+            Synthèse des articles sur la Chine dans la presse internationale du <b>2026-12-01</b>,
+            au travers de <b>65 articles</b> collectés.
+            </span><br><br>
+            
+            <div class="en-bref-box">
+                <span class="en-bref-title">En bref</span>
+                <ul class="en-bref-list">
+                    
+                        <li>La Chine renforce son influence régionale grâce à une diplomatie de haut niveau, en accueillant Kim Jong-un pour resserrer les liens sur fond de tensions avec les États-Unis.</li>
+                    
+                        <li>La Chine accroît sa puissance militaire avec le plus grand porte-avions au monde et durcit la réglementation du secteur technologique, suscitant l’inquiétude des investisseurs étrangers.</li>
+                    
+                        <li>La Chine étend son rôle de leader mondial par l’intermédiaire de forums sur la gouvernance, de projets d’infrastructure et de collaborations scientifiques et éducatives internationales.</li>
+                    
+                    </ul>
+            </div>
+            </div>
+            
+            <div class="article-summary" style="margin-top: 20px;">
+                <img src="/illustrations/2026-12-01/2026-12-01-c1.webp" alt="La Chine dans l’actualité internationale" class="main-image">
+                <p style="margin:0" class="chapitre">La Chine affirme son influence par une diplomatie de haut niveau, notamment en accueillant à plusieurs reprises le dirigeant nord-coréen Kim Jong-un afin de renforcer les relations bilatérales dans un contexte de tensions régionales, et en jouant un rôle clé dans les pourparlers trilatéraux avec les États-Unis et la Russie. Parallèlement, la Chine fait progresser ses capacités militaires et technologiques, notamment en dévoilant le plus grand porte-avions du monde et en renforçant son contrôle réglementaire sur les secteurs des jeux vidéo et des technologies, ce qui souligne les préoccupations croissantes concernant les risques sécuritaires et commerciaux pour les investisseurs étrangers. L’élargissement de son rôle dans la gouvernance mondiale, la coopération spatiale et les projets d’infrastructure met en évidence la stratégie de Pékin visant à façonner un ordre international multipolaire tout en gérant des relations complexes avec les États-Unis et ses voisins régionaux.</p>
+            </div>
+            <h2>Les pays qui parlent la Chine</h2>
+        </div>
+    </div>
+
+<div class="map-section">
+    <div id="map-container"></div>
+</div>
+
+<div class="content-wrapper">
+  <div class="clusters-container">
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #72e5ac; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Engagements diplomatiques entre la Corée du Nord et la Chine</h3>
+        <p class="cluster-description">La Chine a accueilli plusieurs visites d’État du dirigeant nord-coréen Kim Jong-un, marquant un réchauffement diplomatique et signalant un renforcement de la coopération économique et sécuritaire entre les deux nations. Ces visites soulignent l’influence de Pékin dans la géopolitique régionale, positionnant la Chine comme un interlocuteur clé au cœur des tensions persistantes impliquant les États-Unis et d’autres puissances. La poursuite d’un dialogue de haut niveau reflète le poids stratégique de la Chine et son engagement à maintenir la stabilité dans la péninsule coréenne.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/sgp.svg" alt="Singapour" title="Singapour" class="flag-icon">
+                            <a href="https://www.straitstimes.com/global" target="_blank" class="article-link">Le dirigeant nord-coréen Kim se rend à Pékin pour une visite d’État, en quête de liens plus étroits avec la Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/arg.svg" alt="Argentine" title="Argentine" class="flag-icon">
+                            <a href="https://www.clarin.com/mundo/" target="_blank" class="article-link">Kim Jong-un, le dirigeant nord-coréen, est parti en train pour la Chine pour sa deuxième visite en un peu plus d’un mois</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mex.svg" alt="Mexique" title="Mexique" class="flag-icon">
+                            <a href="https://www.eluniversal.com.mx/mundo" target="_blank" class="article-link">Kim Jong-un se rend en Chine pour la première visite officielle de la Corée du Nord en 44 ans ; il doit rencontrer Xi Jinping</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/svn.svg" alt="Slovénie" title="Slovénie" class="flag-icon">
+                            <a href="https://www.delo.si/novice/svet" target="_blank" class="article-link">Pourquoi Pékin accueille Kim Jong-un en ce moment</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kor.svg" alt="Corée du Sud" title="Corée du Sud" class="flag-icon">
+                            <a href="https://www.chosun.com/international/" target="_blank" class="article-link">Kim Jong-un se rend en Chine pour la première fois en 44 ans ; selon le WSJ, son statut s’est élevé</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/lka.svg" alt="Sri Lanka" title="Sri Lanka" class="flag-icon">
+                            <a href="https://www.dailymirror.lk/world-news/213" target="_blank" class="article-link">Kim Jong-un se rend en Chine pour une visite d’État</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/hrv.svg" alt="Croatie" title="Croatie" class="flag-icon">
+                            <a href="https://www.jutarnji.hr/vijesti/svijet" target="_blank" class="article-link">À bord d’un train spécial : Kim Jong-un attendu en Chine pour une visite d’État</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/che.svg" alt="Suisse" title="Suisse" class="flag-icon">
+                            <a href="https://www.nzz.ch/international" target="_blank" class="article-link">Première visite d’État en 44 ans : Kim Jong-un en route pour Pékin à bord d’un train spécial</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ind.svg" alt="Inde" title="Inde" class="flag-icon">
+                            <a href="https://timesofindia.indiatimes.com/world" target="_blank" class="article-link">Sommet Xi-Kim : commerce, relations avec la Russie et éventuelles discussions avec Trump — qu’est-ce qui est à l’ordre du jour ?</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mac.svg" alt="MAC" title="MAC" class="flag-icon">
+                            <a href="https://macaudailytimes.com.mo/category/world" target="_blank" class="article-link">Xi Jinping recevra Kim Jong-un en visite d’État</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/nzl.svg" alt="Nouvelle-Zélande" title="Nouvelle-Zélande" class="flag-icon">
+                            <a href="https://www.nzherald.co.nz/world/" target="_blank" class="article-link">Le dirigeant nord-coréen se rend en Chine à bord d’un train blindé pour une visite d’État</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/dom.svg" alt="République dominicaine" title="République dominicaine" class="flag-icon">
+                            <a href="https://www.diariolibre.com/mundo" target="_blank" class="article-link">Kim Jong-un se rend en Chine pour la première visite officielle de la Corée du Nord depuis 44 ans</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/isr.svg" alt="Israël" title="Israël" class="flag-icon">
+                            <a href="https://www.jpost.com/International" target="_blank" class="article-link">Kim Jong-un quitte la Corée du Nord pour une visite en Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pri.svg" alt="PRI" title="PRI" class="flag-icon">
+                            <a href="https://www.elnuevodia.com/noticias/mundo/" target="_blank" class="article-link">Xi Jinping accueillera le dirigeant nord-coréen Kim Jong Un en visite d’État</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/col.svg" alt="Colombie" title="Colombie" class="flag-icon">
+                            <a href="https://www.eltiempo.com/mundo" target="_blank" class="article-link">Kim Jong-un va se rendre en Chine : six aspects clés de l’alliance avec Xi Jinping, du programme nucléaire et du rapprochement avec les États-Unis</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kwt.svg" alt="Koweït" title="Koweït" class="flag-icon">
+                            <a href="https://www.aljarida.com/%D8%AF%D9%88%D9%84%D9%8A%D8%A7%D8%AA" target="_blank" class="article-link">Kim Jong-un se rend en Chine à bord de son train privé pour renforcer les liens économiques</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/twn.svg" alt="TWN" title="TWN" class="flag-icon">
+                            <a href="https://www.taipeitimes.com/News/world" target="_blank" class="article-link">Kim rencontrera Xi lors de sa première visite d’État officielle</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pry.svg" alt="Paraguay" title="Paraguay" class="flag-icon">
+                            <a href="https://www.ultimahora.com/mundo" target="_blank" class="article-link">Kim Jong-un quitte la Corée du Nord en train pour se rendre en Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/npl.svg" alt="Népal" title="Népal" class="flag-icon">
+                            <a href="https://ekantipur.com/world" target="_blank" class="article-link">Le dirigeant nord-coréen Kim Jong Un se rend en Chine pour une visite d’État</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bel.svg" alt="Belgique" title="Belgique" class="flag-icon">
+                            <a href="https://www.lalibre.be/international" target="_blank" class="article-link">Le dirigeant nord-coréen Kim Jong-un attendu en visite d’État en Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pak.svg" alt="Pakistan" title="Pakistan" class="flag-icon">
+                            <a href="https://www.thenews.com.pk/latest/category/world" target="_blank" class="article-link">Kim Jong-un se rendra en Chine pour s’entretenir avec Xi avant le sommet du G20, confirment les médias d’État</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/est.svg" alt="Estonie" title="Estonie" class="flag-icon">
+                            <a href="https://maailm.postimees.ee/" target="_blank" class="article-link">Kim Jong-un se rend en Chine à bord d’un train privé</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/arg.svg" alt="Argentine" title="Argentine" class="flag-icon">
+                            <a href="https://www.lanacion.com.ar/el-mundo" target="_blank" class="article-link">Kim Jong-un se rend en Chine pour rencontrer Xi Jinping à Pékin</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/egy.svg" alt="Égypte" title="Égypte" class="flag-icon">
+                            <a href="https://www.egyptindependent.com/category/world/" target="_blank" class="article-link">Kim Jong-un se rendra en Chine après avoir refusé une proposition de rencontre avec Trump</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/npl.svg" alt="Népal" title="Népal" class="flag-icon">
+                            <a href="https://ekantipur.com/world" target="_blank" class="article-link">Le dirigeant nord-coréen Kim Jong-un se rendra de nouveau en Chine ; la Chine reste le principal partenaire commercial de la Corée du Nord et une source essentielle de soutien</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/jpn.svg" alt="Japon" title="Japon" class="flag-icon">
+                            <a href="https://www.yomiuri.co.jp/world/" target="_blank" class="article-link">Les relations entre la Chine et la Corée du Nord se rétablissent ; Kim Jong-un se rendra deux fois en Chine à peu d’intervalle</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/rus.svg" alt="Russie" title="Russie" class="flag-icon">
+                            <a href="https://www.kommersant.ru/rubric/5" target="_blank" class="article-link">Kim Jong-un se rend en Chine à l’invitation de Xi Jinping</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #bf72e5; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Les avancées militaires et technologiques de la Chine et les défis en matière de sécurité</h3>
+        <p class="cluster-description">La Chine modernise rapidement ses capacités militaires, comme en témoigne la construction du plus grand porte-avions au monde, ce qui laisse entrevoir un possible rééquilibrage des forces navales. Parallèlement, les préoccupations liées au transfert de technologies, à l’espionnage et aux contrôles à l’exportation persistent, comme l’illustrent l’examen minutieux des activités commerciales de Nvidia et le renforcement des mises en garde américaines à l’intention des entreprises opérant en Chine. Ces évolutions témoignent de la double volonté de la Chine de s’imposer comme une puissance technologique mondiale et de se doter d’une capacité de défense résolument affirmée, dans un contexte de concurrence géopolitique croissante.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/gtm.svg" alt="Guatemala" title="Guatemala" class="flag-icon">
+                            <a href="https://www.prensalibre.com/internacional/" target="_blank" class="article-link">La Chine dépasse le nombre d’autorisations de jeux vidéo de 2025, mais GTA VI reste sans licence</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mus.svg" alt="Maurice" title="Maurice" class="flag-icon">
+                            <a href="https://lexpress.mu/international" target="_blank" class="article-link">Jensen Huang, le patron de Nvidia, témoignera devant le Congrès américain dans un contexte de soupçons d’espionnage</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/idn.svg" alt="Indonésie" title="Indonésie" class="flag-icon">
+                            <a href="https://www.kompas.com/global" target="_blank" class="article-link">La Chine construit le plus grand porte-avions du monde, surpassant l’USS Gerald R. Ford</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/jpn.svg" alt="Japon" title="Japon" class="flag-icon">
+                            <a href="https://www.asahi.com/ajw/" target="_blank" class="article-link">Nouvel avertissement adressé aux entreprises américaines concernant les risques en Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/phl.svg" alt="Philippines" title="Philippines" class="flag-icon">
+                            <a href="https://www.philstar.com/world" target="_blank" class="article-link">Le taïwanais Gigabyte enquête sur des informations faisant état d’un serveur Nvidia retrouvé en Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cri.svg" alt="Costa Rica" title="Costa Rica" class="flag-icon">
+                            <a href="https://www.nacion.com/el-mundo/" target="_blank" class="article-link">Nvidia suivra la localisation géographique de ses puces à l’étranger afin d’empêcher qu’elles n’atteignent la Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/col.svg" alt="Colombie" title="Colombie" class="flag-icon">
+                            <a href="https://www.elespectador.com/noticias/el-mundo/" target="_blank" class="article-link">Nvidia renforce les contrôles à l’exportation pour empêcher le détournement de puces vers la Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/aut.svg" alt="Autriche" title="Autriche" class="flag-icon">
+                            <a href="https://www.diepresse.com/ausland" target="_blank" class="article-link">Alice Huang était-elle vraiment une espionne ?</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/hkg.svg" alt="Hong Kong (Chine)" title="Hong Kong (Chine)" class="flag-icon">
+                            <a href="https://www.scmp.com/news/world" target="_blank" class="article-link">L’UE soutient les Pays-Bas dans leur bras de fer concernant les restrictions américaines visant les activités d’ASML en Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/hrv.svg" alt="Croatie" title="Croatie" class="flag-icon">
+                            <a href="https://www.vecernji.hr/vijesti/svijet" target="_blank" class="article-link">Un nouveau front technologique s’ouvre : la dernière avancée de la Chine inquiète l’Europe quant à son impact potentiel inédit</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/grc.svg" alt="Grèce" title="Grèce" class="flag-icon">
+                            <a href="https://www.kathimerini.gr/world" target="_blank" class="article-link">Bouleversements sur le Vieux Continent : les avions électriques chinois suscitent des inquiétudes chez les constructeurs européens</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/che.svg" alt="Suisse" title="Suisse" class="flag-icon">
+                            <a href="https://www.nzz.ch/international" target="_blank" class="article-link">Le PDG de Nvidia, Jensen Huang, s’attend à être vivement questionné par le Congrès américain cette semaine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/col.svg" alt="Colombie" title="Colombie" class="flag-icon">
+                            <a href="https://www.eltiempo.com/mundo" target="_blank" class="article-link">Nvidia, la Chine et les accords à plusieurs milliards de dollars de Trump : les points clés du témoignage de Jensen Huang devant le Congrès</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/khm.svg" alt="Cambodge" title="Cambodge" class="flag-icon">
+                            <a href="https://phnompenhpost.com/category/international/" target="_blank" class="article-link">Sommet Xi-Kim : la Chine pourrait accroître son influence en jouant le rôle d’intermédiaire entre Trump et Kim</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/che.svg" alt="Suisse" title="Suisse" class="flag-icon">
+                            <a href="https://www.nzz.ch/international" target="_blank" class="article-link">Mais où est donc Alice Huang ? De nouvelles enquêtes mettent en lumière le réseau opaque d’Alice Huang, la femme avec laquelle le PDG de Nvidia, Jensen Huang, a eu une liaison</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #e5d272; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Les efforts de la Chine en matière de gouvernance mondiale, de croissance économique et de connectivité régionale</h3>
+        <p class="cluster-description">La Chine promeut sa vision de la gouvernance mondiale et l’intégration régionale par l’intermédiaire de forums et d’initiatives en matière d’infrastructures, tels que le sommet de l’APEC et les liaisons ferroviaires transfrontalières avec la Russie et le Laos, tout en élargissant les possibilités d’investissement, comme l’illustre le port de libre-échange de Hainan. Les programmes de bourses et les collaborations internationales dans le domaine spatial, notamment l’accueil d’astronautes étrangers à bord de Tiangong, témoignent de l’importance accordée par la Chine à la diplomatie culturelle, scientifique et éducative. Ces efforts visent à renforcer le rôle de la Chine en tant que puissance de premier plan dans un monde multipolaire, en favorisant des partenariats entre les continents et les secteurs.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/hkg.svg" alt="Hong Kong (Chine)" title="Hong Kong (Chine)" class="flag-icon">
+                            <a href="https://www.scmp.com/news/world" target="_blank" class="article-link">Xi Jinping rencontre des dirigeants étrangers : suivi, novembre 2026</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/tcd.svg" alt="Tchad" title="Tchad" class="flag-icon">
+                            <a href="https://www.alwihdainfo.com/tag/international/" target="_blank" class="article-link">Sécurité, APEC et Ukraine : les points clés de la conférence de Poutine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ecu.svg" alt="Équateur" title="Équateur" class="flag-icon">
+                            <a href="https://rebelion.org/categoria/territorios/mundo/" target="_blank" class="article-link">La Chine et sa marche vers un monde juste et équitable</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/omn.svg" alt="Oman" title="Oman" class="flag-icon">
+                            <a href="https://timesofoman.com/category/world" target="_blank" class="article-link">L’astronaute pakistanais revient de la station spatiale chinoise</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/per.svg" alt="Pérou" title="Pérou" class="flag-icon">
+                            <a href="https://larepublica.pe/mundo/" target="_blank" class="article-link">La liaison ferroviaire entre la Chine et la Russie reprend après six ans : 55 heures à bord d’un train avec voiture-restaurant, paré aux grands froids</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/vut.svg" alt="Vanuatu" title="Vanuatu" class="flag-icon">
+                            <a href="https://dailypost.vu/news/" target="_blank" class="article-link">Ouverture de la bourse du gouvernement chinois aux étudiants du Vanuatu</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/civ.svg" alt="Côte d&#39;Ivoire" title="Côte d&#39;Ivoire" class="flag-icon">
+                            <a href="https://www.fratmat.info/etranger" target="_blank" class="article-link">L’équipage de Shenzhou-24, comprenant le premier astronaute étranger, entre dans la station spatiale Tiangong</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ca-qc.svg" alt="CA-QC" title="CA-QC" class="flag-icon">
+                            <a href="https://www.journaldequebec.com/actualite/monde" target="_blank" class="article-link">Le marché chinois est devenu un environnement plus risqué pour les entreprises américaines</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/jpn.svg" alt="Japon" title="Japon" class="flag-icon">
+                            <a href="https://www.asahi.com/ajw/" target="_blank" class="article-link">L’industrie manufacturière chinoise se contracte, la faiblesse de la demande intérieure contrebalançant la demande à l’exportation</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/khm.svg" alt="Cambodge" title="Cambodge" class="flag-icon">
+                            <a href="https://phnompenhpost.com/category/international/" target="_blank" class="article-link">Le Vietnam et la Chine représentent plus de la moitié des arrivées de touristes, tandis que le marché thaïlandais s’effondre</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bfa.svg" alt="Burkina Faso" title="Burkina Faso" class="flag-icon">
+                            <a href="https://www.sidwaya.info/bfcategories/international/" target="_blank" class="article-link">21e session de l’UNESCO sur le patrimoine culturel immatériel en Chine : le ministre Pingdwendé Gilbert Ouédraogo présente la vision du RPP</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/hkg.svg" alt="Hong Kong (Chine)" title="Hong Kong (Chine)" class="flag-icon">
+                            <a href="https://www.scmp.com/news/world" target="_blank" class="article-link">L’envoyé de la Chine au Brésil rejette le « choc chinois » alors que Brasilia renforce ses défenses commerciales</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/lao.svg" alt="Laos" title="Laos" class="flag-icon">
+                            <a href="http://kpl.gov.la/En/" target="_blank" class="article-link">La ligne ferroviaire Laos-Chine célèbre cinq ans d’exploitation, stimulant le commerce et la connectivité</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cub.svg" alt="Cuba" title="Cuba" class="flag-icon">
+                            <a href="http://fr.granma.cu/mundo" target="_blank" class="article-link">Granma met en avant la coopération médiatique lors d’un forum international en Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/afg.svg" alt="Afghanistan" title="Afghanistan" class="flag-icon">
+                            <a href="https://www.pajhwok.com/en/world-news" target="_blank" class="article-link">Une entreprise turkmène propose à des partenaires chinois la création d’une plateforme logistique en Afghanistan</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cub.svg" alt="Cuba" title="Cuba" class="flag-icon">
+                            <a href="http://fr.granma.cu/mundo" target="_blank" class="article-link">Chine : la coopération avec Cuba est légitime et transparente</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/gnq.svg" alt="Guinée équatoriale" title="Guinée équatoriale" class="flag-icon">
+                            <a href="http://www.ahoraeg.com/" target="_blank" class="article-link">L’Afrique et la Chine signent un nouvel accord pour stimuler le développement et l’intégration à travers le continent</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/irl.svg" alt="Irlande" title="Irlande" class="flag-icon">
+                            <a href="https://www.irishtimes.com/news/world" target="_blank" class="article-link">Les élections locales à Taïwan ont-elles des implications plus larges pour les relations avec la Chine ?</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/vnm.svg" alt="Viêt Nam" title="Viêt Nam" class="flag-icon">
+                            <a href="https://vietnamnews.vn/world" target="_blank" class="article-link">Xi appelle à une coopération régionale inclusive fondée sur la solidarité, l’ouverture et l’innovation</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ton.svg" alt="Tonga" title="Tonga" class="flag-icon">
+                            <a href="https://tongaindependent.com/politics/" target="_blank" class="article-link">Les nouveaux plans de développement de la Chine et les opportunités pour les Tonga — Commentaire de l’ambassadeur de Chine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/sur.svg" alt="Suriname" title="Suriname" class="flag-icon">
+                            <a href="https://www.dwtonline.com/" target="_blank" class="article-link">Hainan attire davantage d’investisseurs étrangers</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/deu.svg" alt="Allemagne" title="Allemagne" class="flag-icon">
+                            <a href="https://www.sueddeutsche.de/news/politik/" target="_blank" class="article-link">Ce que les trains verts révèlent de l’économie chinoise</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bfa.svg" alt="Burkina Faso" title="Burkina Faso" class="flag-icon">
+                            <a href="https://www.sidwaya.info/bfcategories/international/" target="_blank" class="article-link">50e anniversaire de la mission médicale chinoise au Burkina Faso : une amitié au-delà des montagnes et des océans, un art de guérir éternel</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+  </div>
+</div>
+
+<script>
+    anychart.onDocumentReady(function() {
+        var map = anychart.map();
+        var credits = map.credits();
+        credits.enabled(false);
+        map.geoData('anychart.maps.world');
+        map.interactivity().selectionMode('none');
+        
+        // Configurer les régions non couvertes
+        map.unboundRegions()
+            .enabled(true)
+            .fill('#f0f0f0')
+            .stroke({
+                color: '#000000',
+                thickness: 0.5,
+                lineJoin: 'round'
+            });
+        map.padding([0, 0, 0, 0]);
+            
+          // Construire les données des séries dynamiquement à partir des clusters
+        var seriesData = [
+        
+            {
+                name: "Engagements diplomatiques entre la Cor\u00e9e du Nord et la Chine",
+                color: "#72e5ac",
+                data: [ {"id": "AR"},  {"id": "BE"},  {"id": "DO"},  {"id": "EE"},  {"id": "EG"},  {"id": "IL"},  {"id": "IN"},  {"id": "KR"},  {"id": "KW"},  {"id": "LK"},  {"id": "MO"},  {"id": "MX"},  {"id": "NP"},  {"id": "NZ"},  {"id": "PK"},  {"id": "PR"},  {"id": "PY"},  {"id": "RU"},  {"id": "SG"},  {"id": "SI"},  {"id": "TW"} ]
+            },
+        
+            {
+                name: "Les avanc\u00e9es militaires et technologiques de la Chine et les d\u00e9fis en mati\u00e8re de s\u00e9curit\u00e9",
+                color: "#bf72e5",
+                data: [ {"id": "AT"},  {"id": "CR"},  {"id": "GR"},  {"id": "GT"},  {"id": "ID"},  {"id": "MU"},  {"id": "PH"} ]
+            },
+        
+            {
+                name: "Les efforts de la Chine en mati\u00e8re de gouvernance mondiale, de croissance \u00e9conomique et de connectivit\u00e9 r\u00e9gionale",
+                color: "#e5d272",
+                data: [ {"id": "AF"},  {"id": "BF"},  {"id": "CI"},  {"id": "CU"},  {"id": "DE"},  {"id": "EC"},  {"id": "GQ"},  {"id": "IE"},  {"id": "LA"},  {"id": "OM"},  {"id": "PE"},  {"id": "SR"},  {"id": "TD"},  {"id": "TO"},  {"id": "VN"},  {"id": "VU"} ]
+            }
+        
+        
+            ,
+            {
+                name: "Plusieurs points de vue : \n- Engagements diplomatiques entre la Cor\u00e9e du Nord et la Chine\n- Les avanc\u00e9es militaires et technologiques de la Chine et les d\u00e9fis en mati\u00e8re de s\u00e9curit\u00e9",
+                color: "#AAAAAA",
+                data: [{"id": "CH"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Engagements diplomatiques entre la Cor\u00e9e du Nord et la Chine\n- Les avanc\u00e9es militaires et technologiques de la Chine et les d\u00e9fis en mati\u00e8re de s\u00e9curit\u00e9",
+                color: "#AAAAAA",
+                data: [{"id": "CO"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Engagements diplomatiques entre la Cor\u00e9e du Nord et la Chine\n- Les avanc\u00e9es militaires et technologiques de la Chine et les d\u00e9fis en mati\u00e8re de s\u00e9curit\u00e9",
+                color: "#AAAAAA",
+                data: [{"id": "HR"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Engagements diplomatiques entre la Cor\u00e9e du Nord et la Chine\n- Les avanc\u00e9es militaires et technologiques de la Chine et les d\u00e9fis en mati\u00e8re de s\u00e9curit\u00e9\n- Les efforts de la Chine en mati\u00e8re de gouvernance mondiale, de croissance \u00e9conomique et de connectivit\u00e9 r\u00e9gionale",
+                color: "#AAAAAA",
+                data: [{"id": "JP"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Les avanc\u00e9es militaires et technologiques de la Chine et les d\u00e9fis en mati\u00e8re de s\u00e9curit\u00e9\n- Les efforts de la Chine en mati\u00e8re de gouvernance mondiale, de croissance \u00e9conomique et de connectivit\u00e9 r\u00e9gionale",
+                color: "#AAAAAA",
+                data: [{"id": "HK"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Les avanc\u00e9es militaires et technologiques de la Chine et les d\u00e9fis en mati\u00e8re de s\u00e9curit\u00e9\n- Les efforts de la Chine en mati\u00e8re de gouvernance mondiale, de croissance \u00e9conomique et de connectivit\u00e9 r\u00e9gionale",
+                color: "#AAAAAA",
+                data: [{"id": "KH"}]
+            }
+        
+        ];
+        
+        // Créer une série pour chaque cluster
+        seriesData.forEach(function(seriesInfo) {
+            var series = map.choropleth(seriesInfo.data);
+            series.name(seriesInfo.name);
+            series.geoIdField('id');
+            series.fill(seriesInfo.color);
+            series.stroke('#000000', 0.5, 'round');
+            
+            // Configuration du hover
+            series.hovered()
+                .fill(anychart.color.lighten(seriesInfo.color, 0.2));
+            
+            // Configuration des tooltips
+            series.tooltip().format(function() {
+                // this.series.name() donne le titre du cluster, this.getData('name') le code pays
+                return this.series.name()
+            });
+        });
+        
+        // Désactiver la légende
+        map.legend(false);
+        
+        // Rendre la carte
+        map.container('map-container');
+        map.draw();
+    });
+
+    function toggleSources(button) {
+        var content = button.nextElementSibling;
+        var isHidden = content.classList.contains('hidden');
+        
+        content.classList.toggle('hidden');
+        button.innerHTML = isHidden ? 'Masquer les sources ▲' : 'Montrer les sources ▼';
+    }
+</script>
+
+ <footer class="mt-5">
+  <div class="container">
+     <div class="row">
+           <div class="left-footer">
+              <p class="text-center"> 2025-2026 © DailyScope.ai |
+                <a href="/fr/privacy.html">Politique de confidentialité</a> |
+                <a href="/fr/terms.html">Mentions légales</a> |
+                <a href="https://www.facebook.com/profile.php?id=61596516433562" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)">Facebook</a>
+              </p>
+           </div>
+     </div>
+  </div>
+</footer>
+
+
+<!-- mobile menu -->
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobilemenu" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="head-contact">
+      <a href="/fr/" class="logo-side">
+      <img src="/assets/images/logo-3-50.png" alt="logo">
+      </a>
+      
+      <div class="mobile-menu-sec mt-3">
+         <ul class="list-unstyled">
+            <li>
+               <a href="/fr/">Actus </a>
+            </li>
+            <li>
+              <a href="/fr/2026-12-01/country_counts.html">Pays</a>
+            </li>
+            <li>
+              <a href="/fr/2026-12-01/labels.html">Thèmes</a>
+            </li>
+            <li>
+              
+              <a href="/fr/2026-12-01/c1.html">Focus : Chine</a>
+              
+            </li>
+            <li>
+              <a href="/fr/about.html">A Propos</a>
+            </li>
+            <li>
+              <a href="/fr/contact.html">Contact</a>
+            </li>
+            <li>
+              <a href="/fr/archives">Archives</a>
+            </li>
+         </ul>
+      </div>
+   </div>
+  </div>
+</div>
+
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
