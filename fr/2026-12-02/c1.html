@@ -1,0 +1,619 @@
+<!-- templates/detail.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<title>La France dans l’actualité internationale</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/assets/images/dailyscope-favicon.png">
+<link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fontawesome-5.15.4.min.css">
+<link href="/assets/css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="/assets/css/owl.theme.default.min.css">
+
+<meta name="description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:title" content="DailyScope.ai — Today’s global news signals">
+<meta property="og:description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:image" content="https://www.dailyscope.ai/assets/images/dailyscope-carte.jpg">
+<meta property="og:url" content="https://www.dailyscope.ai/fr/2026-12-02/c1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DailyScope.ai">
+<link rel="canonical" href="https://www.dailyscope.ai/fr/2026-12-02/c1">
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        page_lang: 'fr',
+        page_type: 'country_focus',
+        
+        
+        
+});
+    (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KL7V4FQH');
+</script>
+
+<link rel="stylesheet" href="/assets/css/pp_detailpage.css">
+<script src="/assets/js/anychart-custom-build.js"></script>
+<script src="/assets/js/world.js"></script>
+ 
+</head>
+<body>
+
+<header>  
+  <div class="middle-section py-2" style="background-color:#244855;">
+      <div class="container">
+        <div class="row row-cols-1 row-cols-lg-3 align-items-center">
+            <div class="col order-3 order-lg-1"><!-- vide --></div>
+             <div class="col order-1 order-lg-2 d-flex justify-content-center align-items-center">
+                <a href="/fr/" class="logo d-table"><img src="/assets/images/logo-3-50.jpg" alt="logo"></a>
+            </div>
+            <div class="col d-flex justify-content-end align-items-center align-self-start order-2 order-lg-3">
+              <a href="https://www.facebook.com/profile.php?id=61596516433562" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="16" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+              <a id="lang-switch" href="#"><img src="/assets/images/flags/gbr.svg" style="width: 24px;height: 16px;object-fit: cover;border-radius: 2px;border: 1px solid #ddd;vertical-align: middle;" alt="English" title="English" class="flag-icon"></a>
+              <script>
+                const currentUrl = window.location.href;
+                const englishUrl = currentUrl.replace('/fr', '/en');
+                document.getElementById('lang-switch').setAttribute('href', englishUrl);
+              </script>                 
+            </div>
+        </div>
+      </div>
+
+  </div>
+</header>
+
+<div class="main-menu">
+  <nav class="navbar navbar-expand-lg navbar-light">
+
+    <div id="menu-id">
+      <div class="container">
+        <a class="navbar-brand d-block d-none" href="/fr/">Navbar</a>
+        <button class="navbar-toggler float-start" type="button" data-bs-toggle="offcanvas" href="#mobilemenu" role="button" aria-controls="offcanvasExample">
+          <span>
+            <i class="fas fa-bars"></i>
+          </span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/">Actus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-02/country_counts.html">Pays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-02/labels.html">Thèmes</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-02/c1.html">Focus : France</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/about.html">A Propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/fr/archives">Archives</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- Total Body  --> 
+<div class="header">
+    <div class="header-inner">
+        <div class="header-content">
+            <h1>La France dans l’actualité internationale</h1>
+            <span style="font-style:italic;font-size:12px;line-height:12px;display:inline-block;">
+            Synthèse des articles sur la France dans la presse internationale du <b>2026-12-02</b>,
+            au travers de <b>40 articles</b> collectés.
+            </span><br><br>
+            
+            <div class="en-bref-box">
+                <span class="en-bref-title">En bref</span>
+                <ul class="en-bref-list">
+                    
+                        <li>L’ancien président Nicolas Sarkozy condamné à cinq ans de prison pour corruption liée au financement libyen de sa campagne, suscitant des appels et un débat politique en France.</li>
+                    
+                        <li>Le président Emmanuel Macron exhorte les dirigeants américains, en particulier Donald Trump, à éviter toute ingérence dans l’élection présidentielle française de 2027 afin de préserver la souveraineté.</li>
+                    
+                        <li>La France s’engage à l’international par le biais d’une coopération militaire près du Mozambique et d’exercices de l’OTAN, tout en faisant face à des problèmes intérieurs tels que les débats sur la politique d’immigration, les violences à caractère raciste et les difficultés du système judiciaire.</li>
+                    
+                    </ul>
+            </div>
+            </div>
+            
+            <div class="article-summary" style="margin-top: 20px;">
+                <img src="/illustrations/2026-12-02/2026-12-02-c1.webp" alt="La France dans l’actualité internationale" class="main-image">
+                <p style="margin:0" class="chapitre">Les évolutions récentes en France tournent largement autour de la condamnation de l’ancien président Nicolas Sarkozy à cinq ans de prison pour corruption liée à un financement libyen, un verdict qui a suscité d’importants débats politiques et des contestations judiciaires. Parallèlement, le président Emmanuel Macron a exhorté à plusieurs reprises des responsables américains, notamment Donald Trump, à respecter la souveraineté électorale française et à éviter toute ingérence dans la prochaine élection présidentielle de 2027, soulignant l’importance accordée par la France à la protection des processus démocratiques. En outre, la France est activement engagée dans la diplomatie internationale et les opérations de sécurité, notamment par son rôle stratégique dans le canal du Mozambique et sa coopération avec l’OTAN, tandis que des défis intérieurs tels que les préoccupations croissantes concernant les politiques d’immigration, les violences à caractère raciste et les débats sur le financement de la justice pénale persistent.</p>
+            </div>
+            <h2>Les pays qui parlent la France</h2>
+        </div>
+    </div>
+
+<div class="map-section">
+    <div id="map-container"></div>
+</div>
+
+<div class="content-wrapper">
+  <div class="clusters-container">
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #72e5ac; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Condamnation de Nicolas Sarkozy pour financement libyen</h3>
+        <p class="cluster-description">De multiples articles confirment la condamnation de Nicolas Sarkozy et sa peine de cinq ans d’emprisonnement pour association de malfaiteurs dans le cadre du financement libyen de sa campagne. Ce jugement est présenté comme un revers judiciaire historique et politiquement important, aux répercussions considérables pour sa réputation et la vie politique française. L’intention de son équipe juridique de faire appel et les dénégations de Sarkozy soulignent la controverse et les divisions persistantes en France concernant la question de la responsabilité et de la corruption.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mli.svg" alt="Mali" title="Mali" class="flag-icon">
+                            <a href="https://bamada.net/category/international" target="_blank" class="article-link">Financement libyen : Nicolas Sarkozy condamné à cinq ans de prison et à 100 000 € d’amende pour association de malfaiteurs</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ita.svg" alt="Italie" title="Italie" class="flag-icon">
+                            <a href="https://www.corriere.it/esteri/" target="_blank" class="article-link">France : Sarkozy condamné en appel à cinq ans de prison dans l’affaire des fonds libyens : « Il y avait un pacte de corruption, mais il n’ira pas en prison »</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bfa.svg" alt="Burkina Faso" title="Burkina Faso" class="flag-icon">
+                            <a href="https://burkina24.com/category/actualite/monde/" target="_blank" class="article-link">France : Nicolas Sarkozy condamné en appel à cinq ans de prison dans l’affaire du financement libyen</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/sur.svg" alt="Suriname" title="Suriname" class="flag-icon">
+                            <a href="https://www.dwtonline.com/" target="_blank" class="article-link">Nicolas Sarkozy condamné en appel à cinq ans de prison</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mli.svg" alt="Mali" title="Mali" class="flag-icon">
+                            <a href="https://bamada.net/category/international" target="_blank" class="article-link">Affaire libyenne : condamnation historique de Nicolas Sarkozy</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bel.svg" alt="Belgique" title="Belgique" class="flag-icon">
+                            <a href="https://www.lalibre.be/international" target="_blank" class="article-link">Affaire libyenne : Nicolas Sarkozy condamné à cinq ans de prison pour association de malfaiteurs</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/deu.svg" alt="Allemagne" title="Allemagne" class="flag-icon">
+                            <a href="https://www.sueddeutsche.de/news/politik/" target="_blank" class="article-link">France : le verdict de Sarkozy prouve sa faillite morale</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cpv.svg" alt="Cap-Vert" title="Cap-Vert" class="flag-icon">
+                            <a href="https://expressodasilhas.cv/mundo" target="_blank" class="article-link">L’ancien président français Nicolas Sarkozy condamné à cinq ans de prison</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/srb.svg" alt="Serbie" title="Serbie" class="flag-icon">
+                            <a href="https://www.politika.rs/scc/svet" target="_blank" class="article-link">Politico : le bureau de Sarkozy perquisitionné dans le cadre d’une enquête</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #72a2e5; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Les mises en garde de Macron contre l’ingérence étrangère dans les élections françaises</h3>
+        <p class="cluster-description">Le président français Emmanuel Macron a régulièrement appelé les dirigeants américains, notamment Donald Trump, à s’abstenir d’intervenir dans l’élection présidentielle française de 2027. Ces appels soulignent les préoccupations liées à la préservation de la souveraineté nationale et de l’intégrité électorale, alors que les craintes d’ingérence étrangère dans les processus démocratiques s’intensifient. La question s’inscrit dans le cadre plus large de la sécurité électorale internationale et des relations diplomatiques entre la France et les États-Unis.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kos.svg" alt="KOS" title="KOS" class="flag-icon">
+                            <a href="https://www.rtklive.com/sq/news-category.php?CatID=10" target="_blank" class="article-link">Macron demande à Trump de ne pas s’ingérer dans les élections présidentielles françaises</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/irq.svg" alt="Irak" title="Irak" class="flag-icon">
+                            <a href="https://www.rudaw.net/sorani/world" target="_blank" class="article-link">Macron et Trump affirment qu’ils ne s’immisceront pas dans l’élection française</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/rou.svg" alt="Roumanie" title="Roumanie" class="flag-icon">
+                            <a href="https://jurnalul.ro/stiri/externe/" target="_blank" class="article-link">Élections en France : Macron demande à Trump de ne pas s’en mêler</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/grl.svg" alt="GRL" title="GRL" class="flag-icon">
+                            <a href="https://sermitsiaq.ag/" target="_blank" class="article-link">Macron demande à Trump de ne pas s’ingérer dans l’élection présidentielle française</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/lva.svg" alt="Lettonie" title="Lettonie" class="flag-icon">
+                            <a href="https://diena.lv/pasaule" target="_blank" class="article-link">Macron exhorte les États-Unis à ne pas intervenir dans la campagne électorale française</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/khm.svg" alt="Cambodge" title="Cambodge" class="flag-icon">
+                            <a href="https://cambodianess.com/world" target="_blank" class="article-link">Macron dit à Trump de « ne pas s’immiscer » dans l’élection française</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/deu.svg" alt="Allemagne" title="Allemagne" class="flag-icon">
+                            <a href="https://www.welt.de/politik/ausland/" target="_blank" class="article-link">France : Macron n’exclut pas un retour à la présidence en 2032</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/lbn.svg" alt="Liban" title="Liban" class="flag-icon">
+                            <a href="https://www.annahar.com/International" target="_blank" class="article-link">Macron n&#39;exclut pas un retour à l&#39;Élysée</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/gbr.svg" alt="Royaume-Uni" title="Royaume-Uni" class="flag-icon">
+                            <a href="https://www.the-independent.com/news/world" target="_blank" class="article-link">Macron met en garde Trump contre toute ingérence dans les élections françaises</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mli.svg" alt="Mali" title="Mali" class="flag-icon">
+                            <a href="https://www.maliweb.net/international" target="_blank" class="article-link">Présidentielle de 2027 : Macron demande à Trump de rester à l’écart de la campagne</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cmr.svg" alt="Cameroun" title="Cameroun" class="flag-icon">
+                            <a href="https://actucameroun.com/category/international/" target="_blank" class="article-link">Élection présidentielle de 2027 : Emmanuel Macron met Donald Trump en garde contre toute ingérence</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mli.svg" alt="Mali" title="Mali" class="flag-icon">
+                            <a href="https://bamada.net/category/international" target="_blank" class="article-link">Emmanuel Macron appelle Donald Trump à ne pas s’immiscer dans l’élection présidentielle française de 2027</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #bf72e5; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Relations internationales et engagements en matière de sécurité</h3>
+        <p class="cluster-description">La France affirme activement son influence stratégique à l’échelle internationale, comme en témoignent sa coopération militaire dans le canal du Mozambique face à la concurrence russe et sa participation aux exercices de renforcement rapide de l’OTAN. Les efforts diplomatiques comprennent des partenariats dans le domaine de la santé avec des responsables mauritaniens ainsi que des échanges culturels, tels que la diplomatie des pandas menée par la Chine avec les zoos français. Ces initiatives illustrent l’engagement de la France à préserver la sécurité et la coopération aux niveaux mondial et régional.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bel.svg" alt="Belgique" title="Belgique" class="flag-icon">
+                            <a href="https://www.lavenir.net/actu/monde/" target="_blank" class="article-link">Ran Ran à Pairi Daiza, Ziyu et Xingyun en France : deux nouveaux pandas géants en provenance de Chine arriveront dans un zoo français en 2027</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/com.svg" alt="Comores" title="Comores" class="flag-icon">
+                            <a href="https://lagazettedescomores.com/" target="_blank" class="article-link">Canal du Mozambique / Pegase 26 : la France face aux ambitions russes</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ukr.svg" alt="Ukraine" title="Ukraine" class="flag-icon">
+                            <a href="https://www.kyivpost.com/category/world" target="_blank" class="article-link">Les forces de l’OTAN testent le renforcement rapide de la Finlande</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/sen.svg" alt="Sénégal" title="Sénégal" class="flag-icon">
+                            <a href="https://www.senenews.com/category/actualites/international" target="_blank" class="article-link">Le Liban arrête un ancien général syrien recherché par la France (AFP)</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mrt.svg" alt="Mauritanie" title="Mauritanie" class="flag-icon">
+                            <a href="https://cridem.org/" target="_blank" class="article-link">Mauritanie-France : visite à Paris du ministre de la Santé pour renforcer le partenariat entre les institutions sanitaires mauritaniennes et françaises</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #e5728f; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Questions sociales et politiques intérieures</h3>
+        <p class="cluster-description">La France est confrontée à des défis persistants, notamment une agression raciste très médiatisée ayant conduit à ce qu’un enfant soit abattu, des débats sur l’augmentation des frais liés à l’immigration proposée par des personnalités politiques, la condamnation de responsables politiques liés à la mise en œuvre de politiques de contrôle de l’immigration, ainsi que des tensions autour de la violence politique impliquant des groupes comme Antifa. Par ailleurs, des questions telles que la surpopulation carcérale pour résorber les déficits budgétaires et les rassemblements électoraux contre les partis d’extrême droite mettent en lumière la complexité du tissu social et des dynamiques politiques à l’approche des prochaines élections.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cod.svg" alt="République démocratique du Congo" title="République démocratique du Congo" class="flag-icon">
+                            <a href="https://lesechos-congobrazza.com/le-monde" target="_blank" class="article-link">France – Attaque raciste à Trappes : Ramatou, la jeune fille de 12 ans touchée par huit balles, voit son état s’améliorer</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/cod.svg" alt="République démocratique du Congo" title="République démocratique du Congo" class="flag-icon">
+                            <a href="https://lesechos-congobrazza.com/le-monde" target="_blank" class="article-link">Titres de séjour à 600 €, naturalisation à 1 000 € : Retailleau veut augmenter les frais liés à l’immigration</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/gha.svg" alt="Ghana" title="Ghana" class="flag-icon">
+                            <a href="https://www.modernghana.com/ghanahome/world/" target="_blank" class="article-link">Un maire français condamné pour avoir refusé de marier des immigrés sans papiers</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/hun.svg" alt="Hongrie" title="Hongrie" class="flag-icon">
+                            <a href="https://magyarnemzet.hu/" target="_blank" class="article-link">Violences d’Antifa en France : les services de renseignement contredisent Mélenchon</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/esp.svg" alt="Espagne" title="Espagne" class="flag-icon">
+                            <a href="https://www.elmundo.es/internacional.html" target="_blank" class="article-link">Louer derrière les barreaux : la formule de la France pour combler son déficit budgétaire grâce à des prisons surpeuplées</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/dza.svg" alt="Algérie" title="Algérie" class="flag-icon">
+                            <a href="https://www.tsa-algerie.com/category/international/" target="_blank" class="article-link">Présidentielle française de 2027 : Sabrina Sebaihi appelle à l’unité derrière Mélenchon face au RN</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #e5d272; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Développements politiques et culturels supplémentaires</h3>
+        <p class="cluster-description">Les sujets supplémentaires comprennent l’ouverture de Macron à un retour en politique, qui reflète sa popularité incertaine, la germanophobie en France influençant les relations européennes, les actions en justice impliquant des athlètes français à l’étranger et les controverses entourant la rhétorique extrémiste en politique. La concurrence entre les marques de mode dans le commerce de détail témoigne également de mutations économiques plus larges, tandis que la France cherche à rationaliser la coopération territoriale européenne. Ces questions diverses illustrent les multiples facettes de la société, de la politique et de la culture françaises.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/gum.svg" alt="GUM" title="GUM" class="flag-icon">
+                            <a href="https://www.guampdn.com/news/" target="_blank" class="article-link">France : Sarkozy nie toute irrégularité dans son procès pour le financement de sa campagne</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mys.svg" alt="Malaisie" title="Malaisie" class="flag-icon">
+                            <a href="https://www.malaymail.com/news/world" target="_blank" class="article-link">Empreintes, dégâts et excuses : des athlètes français comparaissent devant la justice après avoir endommagé le Géant de Tarapacá, vieux de 600 ans</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mus.svg" alt="Maurice" title="Maurice" class="flag-icon">
+                            <a href="https://lexpress.mu/international" target="_blank" class="article-link">Le reportage de The Express sur La Réunion</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/blr.svg" alt="Biélorussie" title="Biélorussie" class="flag-icon">
+                            <a href="https://www.belta.by/" target="_blank" class="article-link">Un candidat à la présidentielle française affirme que Paris dépense des milliards pour l’Ukraine, mais est incapable de se défendre</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/and.svg" alt="Andorre" title="Andorre" class="flag-icon">
+                            <a href="https://www.altaveu.com/actualitat/afers-exteriors" target="_blank" class="article-link">La France demande que le groupement de coopération territoriale ne fasse pas doublon avec d’autres structures existantes</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/grc.svg" alt="Grèce" title="Grèce" class="flag-icon">
+                            <a href="https://www.tovima.gr/category/world/" target="_blank" class="article-link">La germanophobie en France et en Europe</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/che.svg" alt="Suisse" title="Suisse" class="flag-icon">
+                            <a href="https://www.nzz.ch/international" target="_blank" class="article-link">France : l’eurodéputée Rima Hassan condamnée pour apologie du terrorisme – son parti fait campagne avec l’antisémitisme</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/grc.svg" alt="Grèce" title="Grèce" class="flag-icon">
+                            <a href="https://www.kathimerini.gr/world" target="_blank" class="article-link">Zara : entre Shein et Louis Vuitton</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+  </div>
+</div>
+
+<script>
+    anychart.onDocumentReady(function() {
+        var map = anychart.map();
+        var credits = map.credits();
+        credits.enabled(false);
+        map.geoData('anychart.maps.world');
+        map.interactivity().selectionMode('none');
+        
+        // Configurer les régions non couvertes
+        map.unboundRegions()
+            .enabled(true)
+            .fill('#f0f0f0')
+            .stroke({
+                color: '#000000',
+                thickness: 0.5,
+                lineJoin: 'round'
+            });
+        map.padding([0, 0, 0, 0]);
+            
+          // Construire les données des séries dynamiquement à partir des clusters
+        var seriesData = [
+        
+            {
+                name: "Condamnation de Nicolas Sarkozy pour financement libyen",
+                color: "#72e5ac",
+                data: [ {"id": "BF"},  {"id": "CV"},  {"id": "IT"},  {"id": "RS"},  {"id": "SR"} ]
+            },
+        
+            {
+                name: "Les mises en garde de Macron contre l\u2019ing\u00e9rence \u00e9trang\u00e8re dans les \u00e9lections fran\u00e7aises",
+                color: "#72a2e5",
+                data: [ {"id": "CM"},  {"id": "GB"},  {"id": "GL"},  {"id": "IQ"},  {"id": "KH"},  {"id": "LB"},  {"id": "LV"},  {"id": "RO"},  {"id": "XK"} ]
+            },
+        
+            {
+                name: "Relations internationales et engagements en mati\u00e8re de s\u00e9curit\u00e9",
+                color: "#bf72e5",
+                data: [ {"id": "KM"},  {"id": "MR"},  {"id": "SN"},  {"id": "UA"} ]
+            },
+        
+            {
+                name: "Questions sociales et politiques int\u00e9rieures",
+                color: "#e5728f",
+                data: [ {"id": "CD"},  {"id": "DZ"},  {"id": "ES"},  {"id": "GH"},  {"id": "HU"} ]
+            },
+        
+            {
+                name: "D\u00e9veloppements politiques et culturels suppl\u00e9mentaires",
+                color: "#e5d272",
+                data: [ {"id": "AD"},  {"id": "BY"},  {"id": "CH"},  {"id": "GR"},  {"id": "GU"},  {"id": "MU"},  {"id": "MY"} ]
+            }
+        
+        
+            ,
+            {
+                name: "Plusieurs points de vue : \n- Condamnation de Nicolas Sarkozy pour financement libyen\n- Relations internationales et engagements en mati\u00e8re de s\u00e9curit\u00e9",
+                color: "#AAAAAA",
+                data: [{"id": "BE"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Condamnation de Nicolas Sarkozy pour financement libyen\n- Les mises en garde de Macron contre l\u2019ing\u00e9rence \u00e9trang\u00e8re dans les \u00e9lections fran\u00e7aises",
+                color: "#AAAAAA",
+                data: [{"id": "DE"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Condamnation de Nicolas Sarkozy pour financement libyen\n- Les mises en garde de Macron contre l\u2019ing\u00e9rence \u00e9trang\u00e8re dans les \u00e9lections fran\u00e7aises",
+                color: "#AAAAAA",
+                data: [{"id": "ML"}]
+            }
+        
+        ];
+        
+        // Créer une série pour chaque cluster
+        seriesData.forEach(function(seriesInfo) {
+            var series = map.choropleth(seriesInfo.data);
+            series.name(seriesInfo.name);
+            series.geoIdField('id');
+            series.fill(seriesInfo.color);
+            series.stroke('#000000', 0.5, 'round');
+            
+            // Configuration du hover
+            series.hovered()
+                .fill(anychart.color.lighten(seriesInfo.color, 0.2));
+            
+            // Configuration des tooltips
+            series.tooltip().format(function() {
+                // this.series.name() donne le titre du cluster, this.getData('name') le code pays
+                return this.series.name()
+            });
+        });
+        
+        // Désactiver la légende
+        map.legend(false);
+        
+        // Rendre la carte
+        map.container('map-container');
+        map.draw();
+    });
+
+    function toggleSources(button) {
+        var content = button.nextElementSibling;
+        var isHidden = content.classList.contains('hidden');
+        
+        content.classList.toggle('hidden');
+        button.innerHTML = isHidden ? 'Masquer les sources ▲' : 'Montrer les sources ▼';
+    }
+</script>
+
+ <footer class="mt-5">
+  <div class="container">
+     <div class="row">
+           <div class="left-footer">
+              <p class="text-center"> 2025-2026 © DailyScope.ai |
+                <a href="/fr/privacy.html">Politique de confidentialité</a> |
+                <a href="/fr/terms.html">Mentions légales</a> |
+                <a href="https://www.facebook.com/profile.php?id=61596516433562" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)">Facebook</a>
+              </p>
+           </div>
+     </div>
+  </div>
+</footer>
+
+
+<!-- mobile menu -->
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobilemenu" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="head-contact">
+      <a href="/fr/" class="logo-side">
+      <img src="/assets/images/logo-3-50.png" alt="logo">
+      </a>
+      
+      <div class="mobile-menu-sec mt-3">
+         <ul class="list-unstyled">
+            <li>
+               <a href="/fr/">Actus </a>
+            </li>
+            <li>
+              <a href="/fr/2026-12-02/country_counts.html">Pays</a>
+            </li>
+            <li>
+              <a href="/fr/2026-12-02/labels.html">Thèmes</a>
+            </li>
+            <li>
+              
+              <a href="/fr/2026-12-02/c1.html">Focus : France</a>
+              
+            </li>
+            <li>
+              <a href="/fr/about.html">A Propos</a>
+            </li>
+            <li>
+              <a href="/fr/contact.html">Contact</a>
+            </li>
+            <li>
+              <a href="/fr/archives">Archives</a>
+            </li>
+         </ul>
+      </div>
+   </div>
+  </div>
+</div>
+
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

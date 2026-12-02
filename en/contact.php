@@ -28,6 +28,7 @@ function render_page($title, $inner_html) {
       content="DailyScope.ai automatically analyzes global news to highlight the most covered countries and themes.">
 
 <meta property="og:image" content="https://www.dailyscope.ai/assets/images/dailyscope-carte.jpg">
+
 <meta property="og:url" content="https://www.dailyscope.ai/en/contact.php">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DailyScope.ai">
@@ -97,14 +98,14 @@ EOT;
               <a class="nav-link active" aria-current="page" href="/en/">News</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-12-01/country_counts.html">Top Countries</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-12-02/country_counts.html">Top Countries</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-12-01/labels.html">Top Themes</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-12-02/labels.html">Top Themes</a>
             </li>
             
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-12-01/c1.html">Focus: China</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-12-02/c1.html">Focus: France</a>
             </li>
             
             <li class="nav-item">
@@ -158,14 +159,14 @@ EOT;
                <a href="/en/">News </a>
             </li>
             <li>
-              <a href="/en/2026-12-01/country_counts.html">Top Countries</a>
+              <a href="/en/2026-12-02/country_counts.html">Top Countries</a>
             </li>
             <li>
-              <a href="/en/2026-12-01/labels.html">Top Themes</a>
+              <a href="/en/2026-12-02/labels.html">Top Themes</a>
             </li>
             <li>
               
-              <a href="/en/2026-12-01/c1.html">Focus: China</a>
+              <a href="/en/2026-12-02/c1.html">Focus: France</a>
               
             </li>
             <li>
