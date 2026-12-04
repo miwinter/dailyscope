@@ -98,14 +98,14 @@ EOT;
               <a class="nav-link active" aria-current="page" href="/en/">News</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-12-03/country_counts.html">Top Countries</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-12-04/country_counts.html">Top Countries</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-12-03/labels.html">Top Themes</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-12-04/labels.html">Top Themes</a>
             </li>
             
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-12-03/c1.html">Focus: Russia</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-12-04/c1.html">Focus: Brazil</a>
             </li>
             
             <li class="nav-item">
@@ -159,14 +159,14 @@ EOT;
                <a href="/en/">News </a>
             </li>
             <li>
-              <a href="/en/2026-12-03/country_counts.html">Top Countries</a>
+              <a href="/en/2026-12-04/country_counts.html">Top Countries</a>
             </li>
             <li>
-              <a href="/en/2026-12-03/labels.html">Top Themes</a>
+              <a href="/en/2026-12-04/labels.html">Top Themes</a>
             </li>
             <li>
               
-              <a href="/en/2026-12-03/c1.html">Focus: Russia</a>
+              <a href="/en/2026-12-04/c1.html">Focus: Brazil</a>
               
             </li>
             <li>
