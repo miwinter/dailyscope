@@ -48,8 +48,10 @@
 
 <link rel="stylesheet" href="/assets/css/pp_detailpage.css">
 
+<script src="/assets/js/proj4-2.3.15.js"></script>
 <script src="/assets/js/anychart-custom-build.js"></script>
 <script src="/assets/js/world.js"></script>
+<script src="/assets/js/cluster-discs.js"></script>
  
 </head>
 <body>
@@ -126,6 +128,7 @@
         Pays les plus cités dans les articles récoltés aujourd'hui. 
         Survolez un pays pour avoir le nombre d'articles qui y font référence.
         Survolez la légende pour mettre en évidence les pays correspondant à une plage de valeurs.<br>
+        Le diamètre des disques suit une échelle en racine carrée, de 12 à 50 px.
         </span>
       2026-11-22 • 1451 mentions au total</p>
     </div>
@@ -512,6 +515,8 @@
                 return this.getData('name') + " mentions";
             });
         });
+
+        addCountryMentionDiscs(map, seriesData, "fr");
 
         // affichage de la legende
         var legend = map.legend();

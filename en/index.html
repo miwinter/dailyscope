@@ -44,8 +44,10 @@
         f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-KL7V4FQH');
 </script>
+<script src="/assets/js/proj4-2.3.15.js"></script>
 <script src="/assets/js/anychart-custom-build.js"></script>
 <script src="/assets/js/world.js"></script>
+<script src="/assets/js/cluster-discs.js"></script>
 </head>
 <body>
 
@@ -1464,6 +1466,8 @@
             return this.getData("name") + " mentions";
           });
         });
+
+        addCountryMentionDiscs(countryMap, seriesData, "en");
 
         countryLegend = countryMap.legend();
         countryLegend.enabled(true).fontSize(12).margin(0, 0, 0, 0).align("left");

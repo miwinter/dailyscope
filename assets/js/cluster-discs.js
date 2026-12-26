@@ -1,4 +1,4 @@
-/* Fixed 22px country markers for detail and focus maps. */
+/* Country markers: cluster sectors and square-root-scaled mention discs. */
 (function (global) {
     'use strict';
     // [latitude, longitude]. Small-country coordinates from Google DSPL,
@@ -46,6 +46,13 @@
         "VU": [-15.376706, 166.959158],
         "XK": [42.6, 20.9]
     };
+    // Mentioned territories not present among source-country anchors.
+    Object.assign(anchors, {
+        NU: [-19.054445, -169.867233], TT: [10.691803, -61.222503],
+        MP: [17.33083, 145.38469], NR: [-0.522778, 166.931503],
+        PF: [-17.679742, -149.406843], TC: [21.694025, -71.797928],
+        BQ: [12.18, -68.24], MF: [18.08, -63.05]
+    });
     const radius = 11;
 
     function sector(index, count) {
@@ -120,6 +127,56 @@
                     markers(group.filter(p => p.colors.length === count).map(p => ({...p, fill: p.colors[index]})), sector(index, count), .7);
                 }
             }
+        });
+    };
+
+    global.addCountryMentionDiscs = function (map, seriesData, locale) {
+        const geoIds = new Set(global.anychart.maps.world.features.map(f => f.properties.id));
+        const names = new Intl.DisplayNames([locale], {type: 'region'});
+        const points = new Map();
+        seriesData.forEach(bucket => bucket.data.forEach(row => {
+            const id = String(row.id || '').trim().toUpperCase();
+            const count = Number(row.count === undefined ? row.name : row.count);
+            // Organizations/regions such as EU, UN and WB have no country anchor.
+            if (!Number.isFinite(count) || count <= 0 || (!geoIds.has(id) && !anchors[id])) return;
+            const point = {id, name: names.of(id), count, color: bucket.color};
+            if (anchors[id]) [point.lat, point.long] = anchors[id];
+            points.set(id, point);
+        }));
+        if (!points.size) return;
+        const values = Array.from(points.values()).sort((a, b) => b.count - a.count);
+        const minimum = values[values.length - 1].count;
+        const maximum = values[0].count;
+        const groups = new Map();
+        values.forEach(point => {
+            // Scale the colored diameter, not the area. Keep 12/50px endpoints;
+            // ties (including a single-value dataset) always have equal sizes.
+            point.diameter = maximum === minimum ? 50 :
+                12 + 38 * Math.sqrt((point.count - minimum) / (maximum - minimum));
+            // Share a series only when radius, color and anchor type agree.
+            const key = JSON.stringify([point.count, point.color, point.lat === undefined]);
+            if (!groups.has(key)) groups.set(key, []);
+            groups.get(key).push(point);
+        });
+        let order = 0;
+        groups.forEach(data => {
+            const point = data[0];
+            const series = map.marker(data);
+            series.geoIdField('id');
+            series.type('circle');
+            series.size(point.diameter / 2);
+            series.fill(point.color);
+            series.stroke('#ffffff', 1.5);
+            series.labels(false);
+            // Draw smaller discs last, so nearby small countries remain reachable.
+            series.zIndex(50 + order++);
+            series.legendItem().enabled(false);
+            series.hovered().size(point.diameter / 2).fill(point.color).stroke('#ffffff', 1.5);
+            series.tooltip().titleFormat('{%name}');
+            series.tooltip().format(function () {
+                const count = this.getData('count');
+                return count.toLocaleString(locale) + (count === 1 ? ' mention' : ' mentions');
+            });
         });
     };
 })(window);
