@@ -1,0 +1,125 @@
+/* Fixed 22px country markers for detail and focus maps. */
+(function (global) {
+    'use strict';
+    // [latitude, longitude]. Small-country coordinates from Google DSPL,
+    // https://developers.google.com/public-data/docs/canonical/countries_csv
+    // (CC BY 4.0). FR/US anchor their main landmass; CW/SX/XK use local anchors.
+    const anchors = {
+        "AD": [42.546245, 1.601554],
+        "AG": [17.060816, -61.796428],
+        "AS": [-14.270972, -170.132217],
+        "AW": [12.52111, -69.968338],
+        "BB": [13.193887, -59.543198],
+        "BH": [25.930414, 50.637772],
+        "BM": [32.321384, -64.75737],
+        "BS": [25.03428, -77.39628],
+        "CV": [16.002082, -24.013197],
+        "CW": [12.17, -68.99],
+        "DM": [15.414999, -61.370976],
+        "FO": [61.892635, -6.911806],
+        "FR": [46.6, 2.4],
+        "GM": [13.443182, -15.310139],
+        "GU": [13.444304, 144.793731],
+        "HK": [22.396428, 114.109497],
+        "IM": [54.236107, -4.548056],
+        "JM": [18.109581, -77.297508],
+        "KM": [-11.875001, 43.872219],
+        "KN": [17.357822, -62.782998],
+        "LC": [13.909444, -60.978893],
+        "LI": [47.166, 9.555373],
+        "LU": [49.815273, 6.129583],
+        "MC": [43.750298, 7.412841],
+        "MH": [7.131474, 171.184478],
+        "MO": [22.198745, 113.543873],
+        "MT": [35.937496, 14.375416],
+        "MU": [-20.348404, 57.552152],
+        "MV": [3.202778, 73.22068],
+        "PW": [7.51498, 134.58252],
+        "SB": [-9.64571, 160.156194],
+        "SG": [1.352083, 103.819836],
+        "SM": [43.94236, 12.457777],
+        "SX": [18.04, -63.06],
+        "TO": [-21.178986, -175.198242],
+        "US": [39.8, -98.6],
+        "VA": [41.902916, 12.453389],
+        "VG": [18.420695, -64.639968],
+        "VU": [-15.376706, 166.959158],
+        "XK": [42.6, 20.9]
+    };
+    const radius = 11;
+
+    function sector(index, count) {
+        return function (path, x, y, size) {
+            path.moveTo(x, y);
+            const start = -Math.PI / 2 + index * 2 * Math.PI / count;
+            const angle = 2 * Math.PI / count;
+            const steps = Math.ceil(angle / (Math.PI / 48));
+            for (let i = 0; i <= steps; i++) {
+                const a = start + angle * i / steps;
+                path.lineTo(x + size * Math.cos(a), y + size * Math.sin(a));
+            }
+            return path.close();
+        };
+    }
+
+    global.addClusterDiscs = function (map, clusters, sharedCountries, locale) {
+        const countries = new Map();
+        const features = global.anychart.maps.world.features;
+        const geoIds = new Set(features.map(f => f.properties.id));
+        const aliases = new Map();
+        features.forEach(f => {
+            aliases.set(f.properties.id, f.properties.id);
+            aliases.set(f.properties.iso_a3, f.properties.id);
+        });
+        function add(code, index) {
+            code = String(code || '').trim().toUpperCase();
+            const id = aliases.get(code) || code;
+            if (!id || !clusters[index]) return;
+            if (!countries.has(id)) countries.set(id, new Set());
+            countries.get(id).add(index);
+        }
+        clusters.forEach((c, i) => c.pays.forEach(code => add(code, i)));
+        // The presentation helpers remove shared countries from each cluster.
+        // Their membership indexes are 1-based and preserve cluster order.
+        Object.entries(sharedCountries).forEach(([code, indexes]) => {
+            indexes.forEach(i => add(code, i - 1));
+        });
+        const names = new Intl.DisplayNames([locale], {type: 'region'});
+        const points = [];
+        countries.forEach((indexes, id) => {
+            if (!geoIds.has(id) && !anchors[id]) return;
+            const memberships = Array.from(indexes).sort((a, b) => a - b);
+            const point = {
+                id, name: id.length === 2 ? names.of(id) : id,
+                titles: memberships.map(i => clusters[i].title),
+                colors: memberships.map(i => clusters[i].color)
+            };
+            if (anchors[id]) [point.lat, point.long] = anchors[id];
+            points.push(point);
+        });
+        function markers(data, type, stroke) {
+            if (!data.length) return;
+            const series = map.marker(data);
+            series.geoIdField('id');
+            series.type(type);
+            series.size(radius);
+            series.stroke('#ffffff', stroke);
+            series.labels(false);
+            series.zIndex(50);
+            series.hovered().size(radius).stroke('#203541', 1);
+            series.tooltip().titleFormat('{%name}');
+            series.tooltip().format(function () {
+                return this.getData('titles').join('\n');
+            });
+        }
+        [points.filter(p => p.lat === undefined), points.filter(p => p.lat !== undefined)].forEach(group => {
+            markers(group.filter(p => p.colors.length === 1).map(p => ({...p, fill: p.colors[0]})), 'circle', 1.8);
+            const max = Math.max(0, ...group.map(p => p.colors.length));
+            for (let count = 2; count <= max; count++) {
+                for (let index = 0; index < count; index++) {
+                    markers(group.filter(p => p.colors.length === count).map(p => ({...p, fill: p.colors[index]})), sector(index, count), .7);
+                }
+            }
+        });
+    };
+})(window);

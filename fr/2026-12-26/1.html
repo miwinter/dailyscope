@@ -1,0 +1,618 @@
+<!-- templates/detail.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>Attaques russes et front de guerre en Ukraine</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/assets/images/dailyscope-favicon.png">
+<link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fontawesome-5.15.4.min.css">
+<link href="/assets/css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="/assets/css/owl.theme.default.min.css">
+
+<meta name="description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:title" content="DailyScope.ai — Today’s global news signals">
+<meta property="og:description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:image" content="https://www.dailyscope.ai/assets/images/dailyscope-carte.jpg">
+<meta property="og:url" content="https://www.dailyscope.ai/fr/2026-12-26/1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DailyScope.ai">
+<link rel="canonical" href="https://www.dailyscope.ai/fr/2026-12-26/1">
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        page_lang: 'fr',
+        page_type: 'top_news_detail',
+          detail_rank: '1', 
+           topic_name: 'Attaques Russie-Ukraine', 
+           article_id: '2026-12-26_1', 
+});
+    (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KL7V4FQH');
+</script>
+
+<link rel="stylesheet" href="/assets/css/pp_detailpage.css">
+<script src="/assets/js/proj4-2.3.15.js"></script>
+<script src="/assets/js/anychart-custom-build.js"></script>
+<script src="/assets/js/world.js"></script>
+<script src="/assets/js/cluster-discs.js"></script>
+ 
+</head>
+<body>
+
+<header>  
+  <div class="middle-section py-2" style="background-color:#244855;">
+      <div class="container">
+        <div class="row row-cols-1 row-cols-lg-3 align-items-center">
+            <div class="col order-3 order-lg-1"><!-- vide --></div>
+             <div class="col order-1 order-lg-2 d-flex justify-content-center align-items-center">
+                <a href="/fr/" class="logo d-table"><img src="/assets/images/logo-3-50.jpg" alt="logo"></a>
+            </div>
+            <div class="col d-flex justify-content-end align-items-center align-self-start order-2 order-lg-3">
+              <a href="https://www.facebook.com/profile.php?id=61596516433562" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="16" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+              <a href="https://www.linkedin.com/company/dailyscope-ai/" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur LinkedIn (nouvel onglet)" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="20" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+              <a href="https://x.com/dailscopeai" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur X (nouvel onglet)" title="X"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.8 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
+              <a id="lang-switch" href="#"><img src="/assets/images/flags/gbr.svg" style="width: 24px;height: 16px;object-fit: cover;border-radius: 2px;border: 1px solid #ddd;vertical-align: middle;" alt="English" title="English" class="flag-icon"></a>
+              <script>
+                const currentUrl = window.location.href;
+                const englishUrl = currentUrl.replace('/fr', '/en');
+                document.getElementById('lang-switch').setAttribute('href', englishUrl);
+              </script>                 
+            </div>
+        </div>
+      </div>
+
+  </div>
+</header>
+
+<div class="main-menu">
+  <nav class="navbar navbar-expand-lg navbar-light">
+
+    <div id="menu-id">
+      <div class="container">
+        <a class="navbar-brand d-block d-none" href="/fr/">Navbar</a>
+        <button class="navbar-toggler float-start" type="button" data-bs-toggle="offcanvas" href="#mobilemenu" role="button" aria-controls="offcanvasExample">
+          <span>
+            <i class="fas fa-bars"></i>
+          </span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/">Actus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-26/country_counts.html">Pays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-26/labels.html">Thèmes</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-26/c1.html">Focus : Brésil</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/about.html">A Propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/fr/archives">Archives</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- Total Body  -->
+<div class="header">
+    <div class="header-inner">
+        <div class="header-content">
+            <h1>Attaques russes et front de guerre en Ukraine</h1>
+            <div class="metadata" style="color: #666;">
+                <span style="background-color: #E64833; color: white;padding: 5px 5px;font-weight: bold; ">Attaques Russie-Ukraine</span>
+                <span>2026-12-26</span> • <span>42 articles au total</span>
+            </div><br>
+            
+            <div class="en-bref-box">
+                <span class="en-bref-title">En Bref</span>
+                <ul class="en-bref-list">
+                    
+                        <li>Des frappes de missiles russes ont touché Kyiv peu après l’expiration d’un cessez-le-feu de Noël, faisant des blessés et endommageant des habitations, des infrastructures et des installations électriques.</li>
+                    
+                        <li>Des attaques russes meurtrières ont eu lieu dans toute l’Ukraine avant la trêve, faisant des morts et des blessés parmi les civils et causant d’importants dégâts aux infrastructures énergétiques et aux zones résidentielles.</li>
+                    
+                        <li>Alors que le conflit se poursuit, l’Ukraine continue de résister en menant des attaques de drones contre des cibles russes, tandis que les civils subissent la peur, les blessures et les difficultés.</li>
+                    
+                    </ul>
+            </div>
+            </div>
+            
+            <div class="article-summary" style="margin-top: 20px;">
+                <img src="/illustrations/2026-12-26/2026-12-26-1.webp" alt="Attaques russes et front de guerre en Ukraine" class="main-image">
+                <p style="margin:0" class="chapitre">Les reportages portent principalement sur les frappes de missiles russes contre Kyiv, peu après l’expiration du cessez-le-feu de Noël, plusieurs récits situant les explosions ou les attaques dans l’heure environ qui a suivi sa fin. Les reportages les plus détaillés indiquent que les frappes ont touché des zones résidentielles et des infrastructures essentielles, fait au moins 11 blessés et entraîné des coupures de courant, tandis que de nombreux autres articles fournissent peu de détails vérifiés. D’autres articles font état d’attaques russes meurtrières avant la trêve et de frappes ailleurs en Ukraine, qui ont causé la mort de civils et endommagé des habitations ainsi que des infrastructures énergétiques. Les articles mettent également en lumière la peur et les difficultés des civils, la résistance continue de l’Ukraine et les attaques de drones ukrainiens contre des camions russes dans les territoires occupés.</p>
+            </div>
+            <h2>Les pays qui en parlent</h2>
+        </div>
+    </div>
+</div>
+
+<div class="map-section">
+    <div id="map-container"></div>
+</div>
+
+<div class="content-wrapper">
+  <div class="clusters-container">
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #72e5ac; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Kyiv frappée après la trêve de Noël</h3>
+        <p class="cluster-description">La couverture de plusieurs médias décrit des explosions ou des attaques de missiles russes contre Kyiv peu après la fin du cessez-le-feu temporaire, citant souvent les alertes locales ou le maire. Un nombre plus restreint de reportages fait état de dégâts touchant des infrastructures résidentielles ou essentielles et d’au moins 11 blessés ; beaucoup ne fournissent pas davantage de détails, et l’un d’eux rapporte une frappe contre les bureaux de la Croix-Rouge.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/sxm.svg" alt="SXM" title="SXM" class="flag-icon">
+                            <a href="https://www.thedailyherald.sx/" target="_blank" class="article-link">La Russie frappe les bureaux du Comité international de la Croix-Rouge à Kyiv, affirme un ministre ukrainien</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/nld.svg" alt="Pays-Bas" title="Pays-Bas" class="flag-icon">
+                            <a href="https://nos.nl/" target="_blank" class="article-link">La Russie attaque Kyiv avec des missiles peu après la fin du cessez-le-feu de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bra.svg" alt="Brésil" title="Brésil" class="flag-icon">
+                            <a href="https://www1.folha.uol.com.br/mundo/" target="_blank" class="article-link">La Russie attaque Kyiv avec des missiles balistiques quelques heures après la fin de la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/fin.svg" alt="Finlande" title="Finlande" class="flag-icon">
+                            <a href="https://www.is.fi/ulkomaat/" target="_blank" class="article-link">Fin du cessez-le-feu : la Russie lance immédiatement une puissante attaque contre Kyiv</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/swe.svg" alt="Suède" title="Suède" class="flag-icon">
+                            <a href="https://www.svd.se/" target="_blank" class="article-link">Explosions à Kyiv après le cessez-le-feu</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bra.svg" alt="Brésil" title="Brésil" class="flag-icon">
+                            <a href="https://oglobo.globo.com/mundo/" target="_blank" class="article-link">Des explosions signalées à Kyiv après une alerte aux missiles, peu après la fin de la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/usa.svg" alt="États-Unis" title="États-Unis" class="flag-icon">
+                            <a href="https://edition.cnn.com/world" target="_blank" class="article-link">Les missiles et drones russes pilonnent l’Ukraine alors que la trêve de Noël prend fin</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/srb.svg" alt="Serbie" title="Serbie" class="flag-icon">
+                            <a href="https://www.politika.rs/scc/svet" target="_blank" class="article-link">Des missiles balistiques à nouveau au-dessus de Kyiv</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/nor.svg" alt="Norvège" title="Norvège" class="flag-icon">
+                            <a href="https://www.vg.no/nyheter/utenriks" target="_blank" class="article-link">Fin du cessez-le-feu – Kyiv attaquée</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/chl.svg" alt="Chili" title="Chili" class="flag-icon">
+                            <a href="https://www.latercera.com/categoria/mundo/" target="_blank" class="article-link">La Russie reprend ses attaques contre Kyiv quelques minutes après la fin du cessez-le-feu de Noël en Ukraine</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/vnm.svg" alt="Viêt Nam" title="Viêt Nam" class="flag-icon">
+                            <a href="https://tuoitre.vn/the-gioi.htm" target="_blank" class="article-link">La Russie frappe Kyiv peu après la fin du cessez-le-feu</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/arg.svg" alt="Argentine" title="Argentine" class="flag-icon">
+                            <a href="https://www.clarin.com/mundo/" target="_blank" class="article-link">La Russie a lancé une attaque au missile contre Kyiv après la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/arg.svg" alt="Argentine" title="Argentine" class="flag-icon">
+                            <a href="https://www.lanacion.com.ar/el-mundo" target="_blank" class="article-link">Tensions en Ukraine : la Russie lance une attaque d’envergure contre Kyiv après le cessez-le-feu de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ukr.svg" alt="Ukraine" title="Ukraine" class="flag-icon">
+                            <a href="https://kyivindependent.com/" target="_blank" class="article-link">11 blessés à Kyiv après des frappes de missiles russes contre un immeuble résidentiel et des infrastructures critiques, peu après la fin du cessez-le-feu de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/tls.svg" alt="Timor oriental" title="Timor oriental" class="flag-icon">
+                            <a href="https://www.noticiasaominuto.com/mundo" target="_blank" class="article-link">Des explosions entendues à Kyiv après la fin de la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/dom.svg" alt="République dominicaine" title="République dominicaine" class="flag-icon">
+                            <a href="https://www.diariolibre.com/mundo" target="_blank" class="article-link">Explosions à Kyiv après la fin de la trêve de Noël entre l’Ukraine et la Russie</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/uzb.svg" alt="Ouzbékistan" title="Ouzbékistan" class="flag-icon">
+                            <a href="https://kun.uz/news/category/jahon" target="_blank" class="article-link">La Russie a frappé Kyiv juste une heure après la fin du cessez-le-feu</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ben.svg" alt="Bénin" title="Bénin" class="flag-icon">
+                            <a href="https://lanouvelletribune.info/rubrique/politique/" target="_blank" class="article-link">Ukraine : la Russie frappe Kyiv une heure après la fin de la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/swe.svg" alt="Suède" title="Suède" class="flag-icon">
+                            <a href="https://www.dn.se/varlden/" target="_blank" class="article-link">La trêve de Noël est terminée – nouvelles attaques contre Kyiv</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/nor.svg" alt="Norvège" title="Norvège" class="flag-icon">
+                            <a href="https://www.aftenposten.no/verden" target="_blank" class="article-link">Le cessez-le-feu est terminé – nouvelle attaque contre Kyiv</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/idn.svg" alt="Indonésie" title="Indonésie" class="flag-icon">
+                            <a href="https://www.thejakartapost.com/world" target="_blank" class="article-link">Les missiles russes prennent Kyiv pour cible après la fin de la trêve de Noël, affirme le maire</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/hkg.svg" alt="Hong Kong (Chine)" title="Hong Kong (Chine)" class="flag-icon">
+                            <a href="https://www.scmp.com/news/world" target="_blank" class="article-link">Kyiv frappée par des missiles après la fin du cessez-le-feu de Noël, annonce le maire</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/phl.svg" alt="Philippines" title="Philippines" class="flag-icon">
+                            <a href="https://www.philstar.com/world" target="_blank" class="article-link">Des missiles russes prennent Kyiv pour cible après la fin de la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ita.svg" alt="Italie" title="Italie" class="flag-icon">
+                            <a href="https://www.corriere.it/esteri/" target="_blank" class="article-link">Guerre Ukraine-Russie : les dernières nouvelles | La trêve de Noël prend fin, des frappes russes touchent Kyiv : au moins 11 blessés. Le maire déclare : « Des infrastructures ont été touchées »</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/deu.svg" alt="Allemagne" title="Allemagne" class="flag-icon">
+                            <a href="https://www.welt.de/politik/ausland/" target="_blank" class="article-link">« Restez dans les abris » – Des explosions signalées à Kyiv après la fin du cessez-le-feu</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bgd.svg" alt="Bangladesh" title="Bangladesh" class="flag-icon">
+                            <a href="https://bdnews24.com/world" target="_blank" class="article-link">Kyiv attaquée peu après la fin de la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/dnk.svg" alt="Danemark" title="Danemark" class="flag-icon">
+                            <a href="https://nyheder.tv2.dk/udland" target="_blank" class="article-link">Le maire de Kyiv fait état d’explosions seulement une heure et demie après l’expiration du cessez-le-feu</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bgd.svg" alt="Bangladesh" title="Bangladesh" class="flag-icon">
+                            <a href="https://www.thedailystar.net/news/world" target="_blank" class="article-link">Les missiles russes visent Kyiv après la fin de la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/isr.svg" alt="Israël" title="Israël" class="flag-icon">
+                            <a href="https://www.jpost.com/International" target="_blank" class="article-link">Le maire de Kyiv affirme que des missiles ont frappé la ville quelques instants après la fin du cessez-le-feu de Noël avec la Russie</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/rus.svg" alt="Russie" title="Russie" class="flag-icon">
+                            <a href="https://www.kommersant.ru/rubric/5" target="_blank" class="article-link">L’armée russe frappe Kyiv après la fin de la trêve de Noël</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #7279e5; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Frappes meurtrières avant et au-delà de la trêve</h3>
+        <p class="cluster-description">Ces rapports décrivent des attaques russes avant une pause planifiée pour les fêtes, ainsi que des frappes meurtrières ailleurs en Ukraine, notamment à Kyiv et à Zaporijjia. Les récits mettent l’accent sur les morts et les blessés parmi les civils, les dégâts causés aux infrastructures résidentielles et énergétiques, ainsi que les perturbations de l’alimentation électrique, bien que le niveau de détail varie.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/uzb.svg" alt="Ouzbékistan" title="Ouzbékistan" class="flag-icon">
+                            <a href="https://www.gazeta.uz/ru/world/" target="_blank" class="article-link">La Russie lance une attaque massive contre l’Ukraine à l’approche d’une trêve</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/phl.svg" alt="Philippines" title="Philippines" class="flag-icon">
+                            <a href="https://www.philstar.com/world" target="_blank" class="article-link">La Russie lance une offensive meurtrière contre Kyiv quelques heures avant la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/geo.svg" alt="Géorgie" title="Géorgie" class="flag-icon">
+                            <a href="http://georgiatoday.ge/news" target="_blank" class="article-link">Une attaque russe contre Zaporijjia tue une mère et ses deux filles</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mac.svg" alt="MAC" title="MAC" class="flag-icon">
+                            <a href="https://macaudailytimes.com.mo/category/world" target="_blank" class="article-link">Des frappes russes tuent des civils dans des villes ukrainiennes</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/irl.svg" alt="Irlande" title="Irlande" class="flag-icon">
+                            <a href="https://www.irishtimes.com/news/world" target="_blank" class="article-link">Une attaque russe fait deux morts en Ukraine après les appels de dirigeants européens à prolonger le cessez-le-feu</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/vat.svg" alt="Saint-Siège" title="Saint-Siège" class="flag-icon">
+                            <a href="https://www.osservatoreromano.va/it/sections/internazionale.html" target="_blank" class="article-link">Raids russes en Ukraine quelques heures avant la trêve</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kor.svg" alt="Corée du Sud" title="Corée du Sud" class="flag-icon">
+                            <a href="https://www.koreaherald.com/World" target="_blank" class="article-link">Les attaques russes font sept morts en Ukraine quelques heures avant la trêve de Noël</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kwt.svg" alt="Koweït" title="Koweït" class="flag-icon">
+                            <a href="https://kuwaittimes.com/world/" target="_blank" class="article-link">La Russie mène une offensive meurtrière contre Kyiv à l’approche d’une trêve de Noël</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #e572b8; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Les épreuves subies par les civils et la résistance de l’Ukraine</h3>
+        <p class="cluster-description">Cette couverture se concentre sur l’expérience humaine de la guerre, d’un volontaire brésilien blessé par une mine terrestre aux habitants de Zaporijjia qui craignent d’être chassés de chez eux. Un autre reportage présente la résistance continue de l’Ukraine dans un contexte de lourdes pertes et de perspectives de paix incertaines.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pse.svg" alt="Palestine" title="Palestine" class="flag-icon">
+                            <a href="https://www.alquds.com/" target="_blank" class="article-link">Un Brésilien raconte son expérience éprouvante de la guerre en Ukraine après avoir été blessé par une mine terrestre</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/esp.svg" alt="Espagne" title="Espagne" class="flag-icon">
+                            <a href="https://www.elmundo.es/internacional.html" target="_blank" class="article-link">Les projets de la Russie pour détruire Zaporijjia : « Ils veulent nous faire peur pour nous pousser à partir »</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/geo.svg" alt="Géorgie" title="Géorgie" class="flag-icon">
+                            <a href="http://georgiatoday.ge/news" target="_blank" class="article-link">Ukraine : une année de résistance, de lourdes pertes et des espoirs incertains de paix</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #e5d272; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Frappes de drones ukrainiens contre des camions russes</h3>
+        <p class="cluster-description">Un reportage met en avant l’utilisation par l’Ukraine de drones contre des camions russes dans un territoire occupé. Il présente les frappes comme une opération efficace du point de vue d’un participant.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/swe.svg" alt="Suède" title="Suède" class="flag-icon">
+                            <a href="https://www.dn.se/varlden/" target="_blank" class="article-link">Ici, des drones frappent des camions russes en territoire occupé</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+  </div>
+</div>
+
+<script>
+    anychart.onDocumentReady(function() {
+        var map = anychart.map();
+        var credits = map.credits();
+        credits.enabled(false);        
+        map.geoData('anychart.maps.world');
+        map.interactivity().selectionMode('none');
+        
+        // Configurer les régions non couvertes
+        map.unboundRegions()
+            .enabled(true)
+            .fill('#f0f0f0')
+            .stroke({
+                color: '#000000',
+                thickness: 0.5,
+                lineJoin: 'round'
+            });
+        map.padding([0, 0, 0, 0]);
+            
+          // Construire les données des séries dynamiquement à partir des clusters
+        var seriesData = [
+        
+            {
+                name: "Kyiv frapp\u00e9e apr\u00e8s la tr\u00eave de No\u00ebl",
+                color: "#72e5ac",
+                data: [ {"id": "AR"},  {"id": "BD"},  {"id": "BJ"},  {"id": "BR"},  {"id": "CL"},  {"id": "DE"},  {"id": "DK"},  {"id": "DO"},  {"id": "FI"},  {"id": "HK"},  {"id": "ID"},  {"id": "IL"},  {"id": "IT"},  {"id": "NL"},  {"id": "NO"},  {"id": "RS"},  {"id": "RU"},  {"id": "SX"},  {"id": "TL"},  {"id": "UA"},  {"id": "US"},  {"id": "VN"} ]
+            },
+        
+            {
+                name: "Frappes meurtri\u00e8res avant et au-del\u00e0 de la tr\u00eave",
+                color: "#7279e5",
+                data: [ {"id": "IE"},  {"id": "KR"},  {"id": "KW"},  {"id": "MO"},  {"id": "VA"} ]
+            },
+        
+            {
+                name: "Les \u00e9preuves subies par les civils et la r\u00e9sistance de l\u2019Ukraine",
+                color: "#e572b8",
+                data: [ {"id": "ES"},  {"id": "PS"} ]
+            },
+        
+            {
+                name: "Frappes de drones ukrainiens contre des camions russes",
+                color: "#e5d272",
+                data: []
+            }
+        
+        
+            ,
+            {
+                name: "Plusieurs points de vue : \n- Kyiv frapp\u00e9e apr\u00e8s la tr\u00eave de No\u00ebl\n- Frappes meurtri\u00e8res avant et au-del\u00e0 de la tr\u00eave",
+                color: "#AAAAAA",
+                data: [{"id": "PH"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Kyiv frapp\u00e9e apr\u00e8s la tr\u00eave de No\u00ebl\n- Frappes de drones ukrainiens contre des camions russes",
+                color: "#AAAAAA",
+                data: [{"id": "SE"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Kyiv frapp\u00e9e apr\u00e8s la tr\u00eave de No\u00ebl\n- Frappes meurtri\u00e8res avant et au-del\u00e0 de la tr\u00eave",
+                color: "#AAAAAA",
+                data: [{"id": "UZ"}]
+            },
+            {
+                name: "Plusieurs points de vue : \n- Frappes meurtri\u00e8res avant et au-del\u00e0 de la tr\u00eave\n- Les \u00e9preuves subies par les civils et la r\u00e9sistance de l\u2019Ukraine",
+                color: "#AAAAAA",
+                data: [{"id": "GE"}]
+            }
+        
+        ];
+        
+        // Créer une série pour chaque cluster
+        seriesData.forEach(function(seriesInfo) {
+            var series = map.choropleth(seriesInfo.data);
+            series.name(seriesInfo.name);
+            series.geoIdField('id');
+            series.fill(seriesInfo.color);
+            series.stroke('#000000', 0.5, 'round');
+            
+            // Configuration du hover
+            series.hovered()
+                .fill(anychart.color.lighten(seriesInfo.color, 0.2));
+            
+            // Configuration des tooltips
+            series.tooltip().format(function() {
+                // this.series.name() donne le titre du cluster, this.getData('name') le code pays
+                return this.series.name()
+            });
+        });
+        
+        addClusterDiscs(map, [{"color": "#72e5ac", "description": "La couverture de plusieurs m\u00e9dias d\u00e9crit des explosions ou des attaques de missiles russes contre Kyiv peu apr\u00e8s la fin du cessez-le-feu temporaire, citant souvent les alertes locales ou le maire. Un nombre plus restreint de reportages fait \u00e9tat de d\u00e9g\u00e2ts touchant des infrastructures r\u00e9sidentielles ou essentielles et d\u2019au moins 11 bless\u00e9s ; beaucoup ne fournissent pas davantage de d\u00e9tails, et l\u2019un d\u2019eux rapporte une frappe contre les bureaux de la Croix-Rouge.", "pays": ["AR", "BD", "BJ", "BR", "CL", "DE", "DK", "DO", "FI", "HK", "ID", "IL", "IT", "NL", "NO", "RS", "RU", "SX", "TL", "UA", "US", "VN"], "sources": [{"country": "SXM", "flag": "/assets/images/flags/sxm.svg", "link": "https://www.thedailyherald.sx/", "title": "La Russie frappe les bureaux du Comit\u00e9 international de la Croix-Rouge \u00e0 Kyiv, affirme un ministre ukrainien"}, {"country": "Pays-Bas", "flag": "/assets/images/flags/nld.svg", "link": "https://nos.nl/", "title": "La Russie attaque Kyiv avec des missiles peu apr\u00e8s la fin du cessez-le-feu de No\u00ebl"}, {"country": "Br\u00e9sil", "flag": "/assets/images/flags/bra.svg", "link": "https://www1.folha.uol.com.br/mundo/", "title": "La Russie attaque Kyiv avec des missiles balistiques quelques heures apr\u00e8s la fin de la tr\u00eave de No\u00ebl"}, {"country": "Finlande", "flag": "/assets/images/flags/fin.svg", "link": "https://www.is.fi/ulkomaat/", "title": "Fin du cessez-le-feu : la Russie lance imm\u00e9diatement une puissante attaque contre Kyiv"}, {"country": "Su\u00e8de", "flag": "/assets/images/flags/swe.svg", "link": "https://www.svd.se/", "title": "Explosions \u00e0 Kyiv apr\u00e8s le cessez-le-feu"}, {"country": "Br\u00e9sil", "flag": "/assets/images/flags/bra.svg", "link": "https://oglobo.globo.com/mundo/", "title": "Des explosions signal\u00e9es \u00e0 Kyiv apr\u00e8s une alerte aux missiles, peu apr\u00e8s la fin de la tr\u00eave de No\u00ebl"}, {"country": "\u00c9tats-Unis", "flag": "/assets/images/flags/usa.svg", "link": "https://edition.cnn.com/world", "title": "Les missiles et drones russes pilonnent l\u2019Ukraine alors que la tr\u00eave de No\u00ebl prend fin"}, {"country": "Serbie", "flag": "/assets/images/flags/srb.svg", "link": "https://www.politika.rs/scc/svet", "title": "Des missiles balistiques \u00e0 nouveau au-dessus de Kyiv"}, {"country": "Norv\u00e8ge", "flag": "/assets/images/flags/nor.svg", "link": "https://www.vg.no/nyheter/utenriks", "title": "Fin du cessez-le-feu \u2013 Kyiv attaqu\u00e9e"}, {"country": "Chili", "flag": "/assets/images/flags/chl.svg", "link": "https://www.latercera.com/categoria/mundo/", "title": "La Russie reprend ses attaques contre Kyiv quelques minutes apr\u00e8s la fin du cessez-le-feu de No\u00ebl en Ukraine"}, {"country": "Vi\u00eat Nam", "flag": "/assets/images/flags/vnm.svg", "link": "https://tuoitre.vn/the-gioi.htm", "title": "La Russie frappe Kyiv peu apr\u00e8s la fin du cessez-le-feu"}, {"country": "Argentine", "flag": "/assets/images/flags/arg.svg", "link": "https://www.clarin.com/mundo/", "title": "La Russie a lanc\u00e9 une attaque au missile contre Kyiv apr\u00e8s la tr\u00eave de No\u00ebl"}, {"country": "Argentine", "flag": "/assets/images/flags/arg.svg", "link": "https://www.lanacion.com.ar/el-mundo", "title": "Tensions en Ukraine : la Russie lance une attaque d\u2019envergure contre Kyiv apr\u00e8s le cessez-le-feu de No\u00ebl"}, {"country": "Ukraine", "flag": "/assets/images/flags/ukr.svg", "link": "https://kyivindependent.com/", "title": "11 bless\u00e9s \u00e0 Kyiv apr\u00e8s des frappes de missiles russes contre un immeuble r\u00e9sidentiel et des infrastructures critiques, peu apr\u00e8s la fin du cessez-le-feu de No\u00ebl"}, {"country": "Timor oriental", "flag": "/assets/images/flags/tls.svg", "link": "https://www.noticiasaominuto.com/mundo", "title": "Des explosions entendues \u00e0 Kyiv apr\u00e8s la fin de la tr\u00eave de No\u00ebl"}, {"country": "R\u00e9publique dominicaine", "flag": "/assets/images/flags/dom.svg", "link": "https://www.diariolibre.com/mundo", "title": "Explosions \u00e0 Kyiv apr\u00e8s la fin de la tr\u00eave de No\u00ebl entre l\u2019Ukraine et la Russie"}, {"country": "Ouzb\u00e9kistan", "flag": "/assets/images/flags/uzb.svg", "link": "https://kun.uz/news/category/jahon", "title": "La Russie a frapp\u00e9 Kyiv juste une heure apr\u00e8s la fin du cessez-le-feu"}, {"country": "B\u00e9nin", "flag": "/assets/images/flags/ben.svg", "link": "https://lanouvelletribune.info/rubrique/politique/", "title": "Ukraine : la Russie frappe Kyiv une heure apr\u00e8s la fin de la tr\u00eave de No\u00ebl"}, {"country": "Su\u00e8de", "flag": "/assets/images/flags/swe.svg", "link": "https://www.dn.se/varlden/", "title": "La tr\u00eave de No\u00ebl est termin\u00e9e \u2013 nouvelles attaques contre Kyiv"}, {"country": "Norv\u00e8ge", "flag": "/assets/images/flags/nor.svg", "link": "https://www.aftenposten.no/verden", "title": "Le cessez-le-feu est termin\u00e9 \u2013 nouvelle attaque contre Kyiv"}, {"country": "Indon\u00e9sie", "flag": "/assets/images/flags/idn.svg", "link": "https://www.thejakartapost.com/world", "title": "Les missiles russes prennent Kyiv pour cible apr\u00e8s la fin de la tr\u00eave de No\u00ebl, affirme le maire"}, {"country": "Hong Kong (Chine)", "flag": "/assets/images/flags/hkg.svg", "link": "https://www.scmp.com/news/world", "title": "Kyiv frapp\u00e9e par des missiles apr\u00e8s la fin du cessez-le-feu de No\u00ebl, annonce le maire"}, {"country": "Philippines", "flag": "/assets/images/flags/phl.svg", "link": "https://www.philstar.com/world", "title": "Des missiles russes prennent Kyiv pour cible apr\u00e8s la fin de la tr\u00eave de No\u00ebl"}, {"country": "Italie", "flag": "/assets/images/flags/ita.svg", "link": "https://www.corriere.it/esteri/", "title": "Guerre Ukraine-Russie : les derni\u00e8res nouvelles | La tr\u00eave de No\u00ebl prend fin, des frappes russes touchent Kyiv : au moins 11 bless\u00e9s. Le maire d\u00e9clare : \u00ab Des infrastructures ont \u00e9t\u00e9 touch\u00e9es \u00bb"}, {"country": "Allemagne", "flag": "/assets/images/flags/deu.svg", "link": "https://www.welt.de/politik/ausland/", "title": "\u00ab Restez dans les abris \u00bb \u2013 Des explosions signal\u00e9es \u00e0 Kyiv apr\u00e8s la fin du cessez-le-feu"}, {"country": "Bangladesh", "flag": "/assets/images/flags/bgd.svg", "link": "https://bdnews24.com/world", "title": "Kyiv attaqu\u00e9e peu apr\u00e8s la fin de la tr\u00eave de No\u00ebl"}, {"country": "Danemark", "flag": "/assets/images/flags/dnk.svg", "link": "https://nyheder.tv2.dk/udland", "title": "Le maire de Kyiv fait \u00e9tat d\u2019explosions seulement une heure et demie apr\u00e8s l\u2019expiration du cessez-le-feu"}, {"country": "Bangladesh", "flag": "/assets/images/flags/bgd.svg", "link": "https://www.thedailystar.net/news/world", "title": "Les missiles russes visent Kyiv apr\u00e8s la fin de la tr\u00eave de No\u00ebl"}, {"country": "Isra\u00ebl", "flag": "/assets/images/flags/isr.svg", "link": "https://www.jpost.com/International", "title": "Le maire de Kyiv affirme que des missiles ont frapp\u00e9 la ville quelques instants apr\u00e8s la fin du cessez-le-feu de No\u00ebl avec la Russie"}, {"country": "Russie", "flag": "/assets/images/flags/rus.svg", "link": "https://www.kommersant.ru/rubric/5", "title": "L\u2019arm\u00e9e russe frappe Kyiv apr\u00e8s la fin de la tr\u00eave de No\u00ebl"}], "title": "Kyiv frapp\u00e9e apr\u00e8s la tr\u00eave de No\u00ebl"}, {"color": "#7279e5", "description": "Ces rapports d\u00e9crivent des attaques russes avant une pause planifi\u00e9e pour les f\u00eates, ainsi que des frappes meurtri\u00e8res ailleurs en Ukraine, notamment \u00e0 Kyiv et \u00e0 Zaporijjia. Les r\u00e9cits mettent l\u2019accent sur les morts et les bless\u00e9s parmi les civils, les d\u00e9g\u00e2ts caus\u00e9s aux infrastructures r\u00e9sidentielles et \u00e9nerg\u00e9tiques, ainsi que les perturbations de l\u2019alimentation \u00e9lectrique, bien que le niveau de d\u00e9tail varie.", "pays": ["IE", "KR", "KW", "MO", "VA"], "sources": [{"country": "Ouzb\u00e9kistan", "flag": "/assets/images/flags/uzb.svg", "link": "https://www.gazeta.uz/ru/world/", "title": "La Russie lance une attaque massive contre l\u2019Ukraine \u00e0 l\u2019approche d\u2019une tr\u00eave"}, {"country": "Philippines", "flag": "/assets/images/flags/phl.svg", "link": "https://www.philstar.com/world", "title": "La Russie lance une offensive meurtri\u00e8re contre Kyiv quelques heures avant la tr\u00eave de No\u00ebl"}, {"country": "G\u00e9orgie", "flag": "/assets/images/flags/geo.svg", "link": "http://georgiatoday.ge/news", "title": "Une attaque russe contre Zaporijjia tue une m\u00e8re et ses deux filles"}, {"country": "MAC", "flag": "/assets/images/flags/mac.svg", "link": "https://macaudailytimes.com.mo/category/world", "title": "Des frappes russes tuent des civils dans des villes ukrainiennes"}, {"country": "Irlande", "flag": "/assets/images/flags/irl.svg", "link": "https://www.irishtimes.com/news/world", "title": "Une attaque russe fait deux morts en Ukraine apr\u00e8s les appels de dirigeants europ\u00e9ens \u00e0 prolonger le cessez-le-feu"}, {"country": "Saint-Si\u00e8ge", "flag": "/assets/images/flags/vat.svg", "link": "https://www.osservatoreromano.va/it/sections/internazionale.html", "title": "Raids russes en Ukraine quelques heures avant la tr\u00eave"}, {"country": "Cor\u00e9e du Sud", "flag": "/assets/images/flags/kor.svg", "link": "https://www.koreaherald.com/World", "title": "Les attaques russes font sept morts en Ukraine quelques heures avant la tr\u00eave de No\u00ebl"}, {"country": "Kowe\u00eft", "flag": "/assets/images/flags/kwt.svg", "link": "https://kuwaittimes.com/world/", "title": "La Russie m\u00e8ne une offensive meurtri\u00e8re contre Kyiv \u00e0 l\u2019approche d\u2019une tr\u00eave de No\u00ebl"}], "title": "Frappes meurtri\u00e8res avant et au-del\u00e0 de la tr\u00eave"}, {"color": "#e572b8", "description": "Cette couverture se concentre sur l\u2019exp\u00e9rience humaine de la guerre, d\u2019un volontaire br\u00e9silien bless\u00e9 par une mine terrestre aux habitants de Zaporijjia qui craignent d\u2019\u00eatre chass\u00e9s de chez eux. Un autre reportage pr\u00e9sente la r\u00e9sistance continue de l\u2019Ukraine dans un contexte de lourdes pertes et de perspectives de paix incertaines.", "pays": ["ES", "PS"], "sources": [{"country": "Palestine", "flag": "/assets/images/flags/pse.svg", "link": "https://www.alquds.com/", "title": "Un Br\u00e9silien raconte son exp\u00e9rience \u00e9prouvante de la guerre en Ukraine apr\u00e8s avoir \u00e9t\u00e9 bless\u00e9 par une mine terrestre"}, {"country": "Espagne", "flag": "/assets/images/flags/esp.svg", "link": "https://www.elmundo.es/internacional.html", "title": "Les projets de la Russie pour d\u00e9truire Zaporijjia : \u00ab Ils veulent nous faire peur pour nous pousser \u00e0 partir \u00bb"}, {"country": "G\u00e9orgie", "flag": "/assets/images/flags/geo.svg", "link": "http://georgiatoday.ge/news", "title": "Ukraine : une ann\u00e9e de r\u00e9sistance, de lourdes pertes et des espoirs incertains de paix"}], "title": "Les \u00e9preuves subies par les civils et la r\u00e9sistance de l\u2019Ukraine"}, {"color": "#e5d272", "description": "Un reportage met en avant l\u2019utilisation par l\u2019Ukraine de drones contre des camions russes dans un territoire occup\u00e9. Il pr\u00e9sente les frappes comme une op\u00e9ration efficace du point de vue d\u2019un participant.", "pays": [], "sources": [{"country": "Su\u00e8de", "flag": "/assets/images/flags/swe.svg", "link": "https://www.dn.se/varlden/", "title": "Ici, des drones frappent des camions russes en territoire occup\u00e9"}], "title": "Frappes de drones ukrainiens contre des camions russes"}], {"GE": [2, 3], "PH": [1, 2], "SE": [1, 4], "UZ": [1, 2]}, "fr");
+
+        // Désactiver la légende
+        map.legend(false);
+        
+        // Rendre la carte
+        map.container('map-container');
+        map.draw();
+    });
+
+    function toggleSources(button) {
+        var content = button.nextElementSibling;
+        var isHidden = content.classList.contains('hidden');
+        
+        content.classList.toggle('hidden');
+        button.innerHTML = isHidden ? 'Masquer les sources ▲' : 'Montrer les sources ▼';
+    }
+</script>
+
+ <footer class="mt-5">
+  <div class="container">
+     <div class="row">
+           <div class="left-footer">
+              <p class="text-center"> 2025-2026 © DailyScope.ai |
+                <a href="/fr/privacy.html">Politique de confidentialité</a> |
+                <a href="/fr/terms.html">Mentions légales</a> |
+                <a href="https://www.facebook.com/profile.php?id=61596516433562" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)">Facebook</a>
+              </p>
+           </div>
+     </div>
+  </div>
+</footer>
+
+
+<!-- mobile menu -->
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobilemenu" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="head-contact">
+      <a href="/fr/" class="logo-side">
+      <img src="/assets/images/logo-3-50.png" alt="logo">
+      </a>
+      
+      <div class="mobile-menu-sec mt-3">
+         <ul class="list-unstyled">
+            <li>
+               <a href="/fr/">Actus </a>
+            </li>
+            <li>
+              <a href="/fr/2026-12-26/country_counts.html">Pays</a>
+            </li>
+            <li>
+              <a href="/fr/2026-12-26/labels.html">Thèmes</a>
+            </li>
+            <li>
+              
+              <a href="/fr/2026-12-26/c1.html">Focus : Brésil</a>
+              
+            </li>
+            <li>
+              <a href="/fr/about.html">A Propos</a>
+            </li>
+            <li>
+              <a href="/fr/contact.html">Contact</a>
+            </li>
+            <li>
+              <a href="/fr/archives">Archives</a>
+            </li>
+         </ul>
+      </div>
+   </div>
+  </div>
+</div>
+
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
