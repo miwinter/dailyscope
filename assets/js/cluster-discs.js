@@ -131,6 +131,10 @@
     };
 
     global.addCountryMentionDiscs = function (map, seriesData, locale) {
+        // Use the same mobile breakpoint as the country maps' legend layout.
+        const mobile = global.matchMedia('(max-width: 640px)');
+        const markerSeries = [];
+        const markerRadius = diameter => diameter * (mobile.matches ? .25 : .5);
         const geoIds = new Set(global.anychart.maps.world.features.map(f => f.properties.id));
         const names = new Intl.DisplayNames([locale], {type: 'region'});
         const points = new Map();
@@ -164,19 +168,32 @@
             const series = map.marker(data);
             series.geoIdField('id');
             series.type('circle');
-            series.size(point.diameter / 2);
+            series.size(markerRadius(point.diameter));
             series.fill(point.color);
             series.stroke('#ffffff', 1.5);
             series.labels(false);
             // Draw smaller discs last, so nearby small countries remain reachable.
             series.zIndex(50 + order++);
             series.legendItem().enabled(false);
-            series.hovered().size(point.diameter / 2).fill(point.color).stroke('#ffffff', 1.5);
+            series.hovered().size(markerRadius(point.diameter)).fill(point.color).stroke('#ffffff', 1.5);
+            markerSeries.push({series, diameter: point.diameter});
             series.tooltip().titleFormat('{%name}');
             series.tooltip().format(function () {
                 const count = this.getData('count');
                 return count.toLocaleString(locale) + (count === 1 ? ' mention' : ' mentions');
             });
+        });
+        // Also adapt existing markers after rotation or a viewport resize.
+        mobile.addEventListener('change', function () {
+            map.suspendSignalsDispatching();
+            try {
+                markerSeries.forEach(({series, diameter}) => {
+                    series.size(markerRadius(diameter));
+                    series.hovered().size(markerRadius(diameter));
+                });
+            } finally {
+                map.resumeSignalsDispatching(true);
+            }
         });
     };
 })(window);
