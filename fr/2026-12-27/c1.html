@@ -1,0 +1,420 @@
+<!-- templates/detail.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+<title>L’Inde dans l’actualité internationale</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/assets/images/dailyscope-favicon.png">
+<link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fontawesome-5.15.4.min.css">
+<link href="/assets/css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="/assets/css/owl.theme.default.min.css">
+
+<meta name="description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:title" content="DailyScope.ai — Today’s global news signals">
+<meta property="og:description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:image" content="https://www.dailyscope.ai/assets/images/dailyscope-carte.jpg">
+<meta property="og:url" content="https://www.dailyscope.ai/fr/2026-12-27/c1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DailyScope.ai">
+<link rel="canonical" href="https://www.dailyscope.ai/fr/2026-12-27/c1">
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        page_lang: 'fr',
+        page_type: 'country_focus',
+        
+        
+        
+});
+    (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KL7V4FQH');
+</script>
+
+<link rel="stylesheet" href="/assets/css/pp_detailpage.css">
+<script src="/assets/js/proj4-2.3.15.js"></script>
+<script src="/assets/js/anychart-custom-build.js"></script>
+<script src="/assets/js/world.js"></script>
+<script src="/assets/js/cluster-discs.js"></script>
+ 
+</head>
+<body>
+
+<header>  
+  <div class="middle-section py-2" style="background-color:#244855;">
+      <div class="container">
+        <div class="row row-cols-1 row-cols-lg-3 align-items-center">
+            <div class="col order-3 order-lg-1"><!-- vide --></div>
+             <div class="col order-1 order-lg-2 d-flex justify-content-center align-items-center">
+                <a href="/fr/" class="logo d-table"><img src="/assets/images/logo-3-50.jpg" alt="logo"></a>
+            </div>
+            <div class="col d-flex justify-content-end align-items-center align-self-start order-2 order-lg-3">
+              <a href="https://www.facebook.com/profile.php?id=61596516433562" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="16" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+              <a href="https://www.linkedin.com/company/dailyscope-ai/" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur LinkedIn (nouvel onglet)" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="20" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+              <a href="https://x.com/dailscopeai" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur X (nouvel onglet)" title="X"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.8 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
+              <a id="lang-switch" href="#"><img src="/assets/images/flags/gbr.svg" style="width: 24px;height: 16px;object-fit: cover;border-radius: 2px;border: 1px solid #ddd;vertical-align: middle;" alt="English" title="English" class="flag-icon"></a>
+              <script>
+                const currentUrl = window.location.href;
+                const englishUrl = currentUrl.replace('/fr', '/en');
+                document.getElementById('lang-switch').setAttribute('href', englishUrl);
+              </script>                 
+            </div>
+        </div>
+      </div>
+
+  </div>
+</header>
+
+<div class="main-menu">
+  <nav class="navbar navbar-expand-lg navbar-light">
+
+    <div id="menu-id">
+      <div class="container">
+        <a class="navbar-brand d-block d-none" href="/fr/">Navbar</a>
+        <button class="navbar-toggler float-start" type="button" data-bs-toggle="offcanvas" href="#mobilemenu" role="button" aria-controls="offcanvasExample">
+          <span>
+            <i class="fas fa-bars"></i>
+          </span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/">Actus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-27/country_counts.html">Pays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-27/labels.html">Thèmes</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-27/c1.html">Focus : Inde</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/about.html">A Propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/fr/archives">Archives</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- Total Body  --> 
+<div class="header">
+    <div class="header-inner">
+        <div class="header-content">
+            <h1>L’Inde dans l’actualité internationale</h1>
+            <span style="font-style:italic;font-size:12px;line-height:12px;display:inline-block;">
+            Synthèse des articles sur l’Inde dans la presse internationale du <b>2026-12-27</b>,
+            au travers de <b>7 articles</b> collectés.
+            </span><br><br>
+            
+            <div class="en-bref-box">
+                <span class="en-bref-title">En bref</span>
+                <ul class="en-bref-list">
+                    
+                        <li>L’Inde fait face à des défis internes complexes : le vieillissement de la population coexiste avec une importante jeunesse, les débats environnementaux influent sur les traditions, et des catastrophes meurtrières mettent en lumière les problèmes de sécurité.</li>
+                    
+                        <li>Les relations internationales de l’Inde se resserrent grâce à un accord commercial majeur avec l’UE et à l’évolution de la politique frontalière, qui affecte les commerçants locaux.</li>
+                    
+                        <li>À l’échelle mondiale, le dirigeant brésilien reconnaît l’Inde comme un soutien essentiel à l’élargissement des alliances démocratiques.</li>
+                    
+                    </ul>
+            </div>
+            </div>
+            
+            <div class="article-summary" style="margin-top: 20px;">
+                <img src="/illustrations/2026-12-27/2026-12-27-c1.webp" alt="L’Inde dans l’actualité internationale" class="main-image">
+                <p style="margin:0" class="chapitre">L’Inde est confrontée à de multiples défis internes, notamment au vieillissement de sa population malgré une structure démographique jeune, à des préoccupations environnementales qui affectent les traditions culturelles, ainsi qu’à des accidents tragiques tels que des avalanches meurtrières et l’explosion d’une mine de charbon. Dans le même temps, les relations internationales stratégiques de l’Inde évoluent, comme l’illustre son important accord commercial avec l’Union européenne et les dynamiques politiques qui influent sur les commerçants transfrontaliers. Par ailleurs, des points de vue extérieurs mettent en lumière la position de l’Inde au sein des réseaux mondiaux de soutien à la démocratie, telle qu’elle a été formulée par les dirigeants brésiliens.</p>
+            </div>
+            <h2>Les pays qui parlent l’Inde</h2>
+        </div>
+    </div>
+
+<div class="map-section">
+    <div id="map-container"></div>
+</div>
+
+<div class="content-wrapper">
+  <div class="clusters-container">
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #72e5ac; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Questions démographiques et sociales en Inde</h3>
+        <p class="cluster-description">L’Inde connaît une transition démographique, alors que sa nombreuse population jeune coexiste avec une population âgée en augmentation, ce qui suscite des inquiétudes quant aux besoins sociaux futurs. Les débats culturels autour de la pollution mettent en lumière les tensions entre tradition et modernisation, reflétant des défis sociétaux plus larges.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ita.svg" alt="Italie" title="Italie" class="flag-icon">
+                            <a href="https://www.repubblica.it/esteri/" target="_blank" class="article-link">L’Inde se vide de ses habitants, et les personnes âgées deviennent une préoccupation pour ce pays de jeunes</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/bel.svg" alt="Belgique" title="Belgique" class="flag-icon">
+                            <a href="https://www.lalibre.be/international" target="_blank" class="article-link">En Inde, Diwali divise l’opinion : faut-il sacrifier les traditions pour lutter contre la pollution ?</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #7279e5; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Défis environnementaux et catastrophes</h3>
+        <p class="cluster-description">L’Inde a récemment été confrontée à de graves catastrophes naturelles, notamment des avalanches et des éboulements ayant fait des victimes, ainsi qu’à de tragiques accidents industriels, comme l’explosion d’une mine de charbon qui a causé un lourd bilan humain. Ces événements soulignent les défis persistants en matière de gestion des catastrophes et de sécurité des travailleurs.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/grl.svg" alt="GRL" title="GRL" class="flag-icon">
+                            <a href="https://sermitsiaq.ag/" target="_blank" class="article-link">Les avalanches et les éboulements font sept morts après des chutes de neige en Inde</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/zaf.svg" alt="Afrique du Sud" title="Afrique du Sud" class="flag-icon">
+                            <a href="https://www.dailymaverick.co.za/section/world/" target="_blank" class="article-link">Une explosion dans une mine de charbon en Inde fait 42 morts, laissant peu d’espoir pour les ouvriers piégés</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #e572b8; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Dynamiques économiques et politiques</h3>
+        <p class="cluster-description">Les relations internationales de l’Inde sont marquées par de nouveaux accords économiques, comme l’accord commercial déterminant conclu avec l’Union européenne, qui témoignent de liens et d’une coopération qui se renforcent. Parallèlement, les évolutions géopolitiques ont des répercussions sur les communautés locales, comme en témoignent les préoccupations des commerçants indiens des régions frontalières face aux changements politiques régionaux.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/are.svg" alt="Émirats arabes unis" title="Émirats arabes unis" class="flag-icon">
+                            <a href="https://gulfnews.com/world" target="_blank" class="article-link">Les commerçants indiens des zones frontalières craignent les répercussions du retour de Hasina</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/vnm.svg" alt="Viêt Nam" title="Viêt Nam" class="flag-icon">
+                            <a href="https://vietnamnews.vn/world" target="_blank" class="article-link">L’Inde et l’UE signent à Bruxelles « l’accord de tous les accords » en présence du Premier ministre Modi et des principaux dirigeants de l’UE</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #e5d272; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Le rôle de l’Inde dans les mouvements démocratiques mondiaux</h3>
+        <p class="cluster-description">Le président brésilien Lula présente l’Inde, aux côtés de la Chine, comme faisant partie d’une « armée » grandissante de soutien démocratique, ce qui reflète l’importance de l’Inde dans le paysage politique mondial. Cette présentation souligne l’influence de l’Inde dans la formation d’alliances démocratiques internationales.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/omn.svg" alt="Oman" title="Oman" class="flag-icon">
+                            <a href="https://timesofoman.com/category/world" target="_blank" class="article-link">Le président brésilien Lula aspire à dépasser l’Inde et la Chine en matière de soutien à l’« armée », qu’il présente comme une force démocratique</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+  </div>
+</div>
+
+<script>
+    anychart.onDocumentReady(function() {
+        var map = anychart.map();
+        var credits = map.credits();
+        credits.enabled(false);
+        map.geoData('anychart.maps.world');
+        map.interactivity().selectionMode('none');
+        
+        // Configurer les régions non couvertes
+        map.unboundRegions()
+            .enabled(true)
+            .fill('#f0f0f0')
+            .stroke({
+                color: '#000000',
+                thickness: 0.5,
+                lineJoin: 'round'
+            });
+        map.padding([0, 0, 0, 0]);
+            
+          // Construire les données des séries dynamiquement à partir des clusters
+        var seriesData = [
+        
+            {
+                name: "Questions d\u00e9mographiques et sociales en Inde",
+                color: "#72e5ac",
+                data: [ {"id": "BE"},  {"id": "IT"} ]
+            },
+        
+            {
+                name: "D\u00e9fis environnementaux et catastrophes",
+                color: "#7279e5",
+                data: [ {"id": "GL"},  {"id": "ZA"} ]
+            },
+        
+            {
+                name: "Dynamiques \u00e9conomiques et politiques",
+                color: "#e572b8",
+                data: [ {"id": "AE"},  {"id": "VN"} ]
+            },
+        
+            {
+                name: "Le r\u00f4le de l\u2019Inde dans les mouvements d\u00e9mocratiques mondiaux",
+                color: "#e5d272",
+                data: [ {"id": "OM"} ]
+            }
+        
+        
+        ];
+        
+        // Créer une série pour chaque cluster
+        seriesData.forEach(function(seriesInfo) {
+            var series = map.choropleth(seriesInfo.data);
+            series.name(seriesInfo.name);
+            series.geoIdField('id');
+            series.fill(seriesInfo.color);
+            series.stroke('#000000', 0.5, 'round');
+            
+            // Configuration du hover
+            series.hovered()
+                .fill(anychart.color.lighten(seriesInfo.color, 0.2));
+            
+            // Configuration des tooltips
+            series.tooltip().format(function() {
+                // this.series.name() donne le titre du cluster, this.getData('name') le code pays
+                return this.series.name()
+            });
+        });
+        
+        addClusterDiscs(map, [{"color": "#72e5ac", "description": "L\u2019Inde conna\u00eet une transition d\u00e9mographique, alors que sa nombreuse population jeune coexiste avec une population \u00e2g\u00e9e en augmentation, ce qui suscite des inqui\u00e9tudes quant aux besoins sociaux futurs. Les d\u00e9bats culturels autour de la pollution mettent en lumi\u00e8re les tensions entre tradition et modernisation, refl\u00e9tant des d\u00e9fis soci\u00e9taux plus larges.", "pays": ["BE", "IT"], "sources": [{"country": "Italie", "flag": "/assets/images/flags/ita.svg", "link": "https://www.repubblica.it/esteri/", "title": "L\u2019Inde se vide de ses habitants, et les personnes \u00e2g\u00e9es deviennent une pr\u00e9occupation pour ce pays de jeunes"}, {"country": "Belgique", "flag": "/assets/images/flags/bel.svg", "link": "https://www.lalibre.be/international", "title": "En Inde, Diwali divise l\u2019opinion : faut-il sacrifier les traditions pour lutter contre la pollution ?"}], "title": "Questions d\u00e9mographiques et sociales en Inde"}, {"color": "#7279e5", "description": "L\u2019Inde a r\u00e9cemment \u00e9t\u00e9 confront\u00e9e \u00e0 de graves catastrophes naturelles, notamment des avalanches et des \u00e9boulements ayant fait des victimes, ainsi qu\u2019\u00e0 de tragiques accidents industriels, comme l\u2019explosion d\u2019une mine de charbon qui a caus\u00e9 un lourd bilan humain. Ces \u00e9v\u00e9nements soulignent les d\u00e9fis persistants en mati\u00e8re de gestion des catastrophes et de s\u00e9curit\u00e9 des travailleurs.", "pays": ["GL", "ZA"], "sources": [{"country": "GRL", "flag": "/assets/images/flags/grl.svg", "link": "https://sermitsiaq.ag/", "title": "Les avalanches et les \u00e9boulements font sept morts apr\u00e8s des chutes de neige en Inde"}, {"country": "Afrique du Sud", "flag": "/assets/images/flags/zaf.svg", "link": "https://www.dailymaverick.co.za/section/world/", "title": "Une explosion dans une mine de charbon en Inde fait 42 morts, laissant peu d\u2019espoir pour les ouvriers pi\u00e9g\u00e9s"}], "title": "D\u00e9fis environnementaux et catastrophes"}, {"color": "#e572b8", "description": "Les relations internationales de l\u2019Inde sont marqu\u00e9es par de nouveaux accords \u00e9conomiques, comme l\u2019accord commercial d\u00e9terminant conclu avec l\u2019Union europ\u00e9enne, qui t\u00e9moignent de liens et d\u2019une coop\u00e9ration qui se renforcent. Parall\u00e8lement, les \u00e9volutions g\u00e9opolitiques ont des r\u00e9percussions sur les communaut\u00e9s locales, comme en t\u00e9moignent les pr\u00e9occupations des commer\u00e7ants indiens des r\u00e9gions frontali\u00e8res face aux changements politiques r\u00e9gionaux.", "pays": ["AE", "VN"], "sources": [{"country": "\u00c9mirats arabes unis", "flag": "/assets/images/flags/are.svg", "link": "https://gulfnews.com/world", "title": "Les commer\u00e7ants indiens des zones frontali\u00e8res craignent les r\u00e9percussions du retour de Hasina"}, {"country": "Vi\u00eat Nam", "flag": "/assets/images/flags/vnm.svg", "link": "https://vietnamnews.vn/world", "title": "L\u2019Inde et l\u2019UE signent \u00e0 Bruxelles \u00ab l\u2019accord de tous les accords \u00bb en pr\u00e9sence du Premier ministre Modi et des principaux dirigeants de l\u2019UE"}], "title": "Dynamiques \u00e9conomiques et politiques"}, {"color": "#e5d272", "description": "Le pr\u00e9sident br\u00e9silien Lula pr\u00e9sente l\u2019Inde, aux c\u00f4t\u00e9s de la Chine, comme faisant partie d\u2019une \u00ab arm\u00e9e \u00bb grandissante de soutien d\u00e9mocratique, ce qui refl\u00e8te l\u2019importance de l\u2019Inde dans le paysage politique mondial. Cette pr\u00e9sentation souligne l\u2019influence de l\u2019Inde dans la formation d\u2019alliances d\u00e9mocratiques internationales.", "pays": ["OM"], "sources": [{"country": "Oman", "flag": "/assets/images/flags/omn.svg", "link": "https://timesofoman.com/category/world", "title": "Le pr\u00e9sident br\u00e9silien Lula aspire \u00e0 d\u00e9passer l\u2019Inde et la Chine en mati\u00e8re de soutien \u00e0 l\u2019\u00ab arm\u00e9e \u00bb, qu\u2019il pr\u00e9sente comme une force d\u00e9mocratique"}], "title": "Le r\u00f4le de l\u2019Inde dans les mouvements d\u00e9mocratiques mondiaux"}], {}, "fr");
+
+        // Désactiver la légende
+        map.legend(false);
+        
+        // Rendre la carte
+        map.container('map-container');
+        map.draw();
+    });
+
+    function toggleSources(button) {
+        var content = button.nextElementSibling;
+        var isHidden = content.classList.contains('hidden');
+        
+        content.classList.toggle('hidden');
+        button.innerHTML = isHidden ? 'Masquer les sources ▲' : 'Montrer les sources ▼';
+    }
+</script>
+
+ <footer class="mt-5">
+  <div class="container">
+     <div class="row">
+           <div class="left-footer">
+              <p class="text-center"> 2025-2026 © DailyScope.ai |
+                <a href="/fr/privacy.html">Politique de confidentialité</a> |
+                <a href="/fr/terms.html">Mentions légales</a> |
+                <a href="https://www.facebook.com/profile.php?id=61596516433562" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)">Facebook</a>
+              </p>
+           </div>
+     </div>
+  </div>
+</footer>
+
+
+<!-- mobile menu -->
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobilemenu" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="head-contact">
+      <a href="/fr/" class="logo-side">
+      <img src="/assets/images/logo-3-50.png" alt="logo">
+      </a>
+      
+      <div class="mobile-menu-sec mt-3">
+         <ul class="list-unstyled">
+            <li>
+               <a href="/fr/">Actus </a>
+            </li>
+            <li>
+              <a href="/fr/2026-12-27/country_counts.html">Pays</a>
+            </li>
+            <li>
+              <a href="/fr/2026-12-27/labels.html">Thèmes</a>
+            </li>
+            <li>
+              
+              <a href="/fr/2026-12-27/c1.html">Focus : Inde</a>
+              
+            </li>
+            <li>
+              <a href="/fr/about.html">A Propos</a>
+            </li>
+            <li>
+              <a href="/fr/contact.html">Contact</a>
+            </li>
+            <li>
+              <a href="/fr/archives">Archives</a>
+            </li>
+         </ul>
+      </div>
+   </div>
+  </div>
+</div>
+
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
