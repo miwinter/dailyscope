@@ -361,6 +361,38 @@ header{
 	height: 221px;
 	margin-bottom:0;
 }
+
+@media (min-width: 992px) {
+    .hilights-news:has(.dominant-heading-icon):has(.shorts-news-d1 > .col:nth-child(3)) {
+        .main-st-sec {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            height: 100%;
+        }
+
+        /* Les deux rangées de droite déterminent la hauteur de la grille. */
+        .min-slider-st {
+            position: relative;
+            flex: 1;
+            width: 100%;
+        }
+
+        .min-slider-st .main-news {
+            position: absolute;
+            inset: 0;
+        }
+
+        .min-slider-st :is(.owl-stage-outer, .owl-stage, .owl-item, .comon-slider-items, figure) {
+            height: 100%;
+        }
+
+        .comon-slider-items {
+            display: block;
+        }
+    }
+}
+
 .shorts-news-d1 .comon-slider-items p{
 	font-size: 13px;
 	line-height: 15px;
