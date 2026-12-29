@@ -53,8 +53,6 @@
         PF: [-17.679742, -149.406843], TC: [21.694025, -71.797928],
         BQ: [12.18, -68.24], MF: [18.08, -63.05]
     });
-    const radius = 11;
-
     function sector(index, count) {
         return function (path, x, y, size) {
             path.moveTo(x, y);
@@ -70,6 +68,9 @@
     }
 
     global.addClusterDiscs = function (map, clusters, sharedCountries, locale) {
+        const mobile = global.matchMedia('(max-width: 640px)');
+        const markerSeries = [];
+        const markerRadius = () => mobile.matches ? 5.5 : 11;
         const countries = new Map();
         const features = global.anychart.maps.world.features;
         const geoIds = new Set(features.map(f => f.properties.id));
@@ -109,11 +110,12 @@
             const series = map.marker(data);
             series.geoIdField('id');
             series.type(type);
-            series.size(radius);
+            series.size(markerRadius());
             series.stroke('#ffffff', stroke);
             series.labels(false);
             series.zIndex(50);
-            series.hovered().size(radius).stroke('#203541', 1);
+            series.hovered().size(markerRadius()).stroke('#203541', 1);
+            markerSeries.push(series);
             series.tooltip().titleFormat('{%name}');
             series.tooltip().format(function () {
                 return this.getData('titles').join('\n');
@@ -128,9 +130,25 @@
                 }
             }
         });
+        // Keep circles and all their colored sectors aligned after rotation.
+        mobile.addEventListener('change', function () {
+            map.suspendSignalsDispatching();
+            try {
+                markerSeries.forEach(series => {
+                    series.size(markerRadius());
+                    series.hovered().size(markerRadius());
+                });
+            } finally {
+                map.resumeSignalsDispatching(true);
+            }
+        });
     };
 
     global.addCountryMentionDiscs = function (map, seriesData, locale) {
+        // Use the same mobile breakpoint as the country maps' legend layout.
+        const mobile = global.matchMedia('(max-width: 640px)');
+        const markerSeries = [];
+        const markerRadius = diameter => diameter * (mobile.matches ? .25 : .5);
         const geoIds = new Set(global.anychart.maps.world.features.map(f => f.properties.id));
         const names = new Intl.DisplayNames([locale], {type: 'region'});
         const points = new Map();
@@ -164,19 +182,32 @@
             const series = map.marker(data);
             series.geoIdField('id');
             series.type('circle');
-            series.size(point.diameter / 2);
+            series.size(markerRadius(point.diameter));
             series.fill(point.color);
             series.stroke('#ffffff', 1.5);
             series.labels(false);
             // Draw smaller discs last, so nearby small countries remain reachable.
             series.zIndex(50 + order++);
             series.legendItem().enabled(false);
-            series.hovered().size(point.diameter / 2).fill(point.color).stroke('#ffffff', 1.5);
+            series.hovered().size(markerRadius(point.diameter)).fill(point.color).stroke('#ffffff', 1.5);
+            markerSeries.push({series, diameter: point.diameter});
             series.tooltip().titleFormat('{%name}');
             series.tooltip().format(function () {
                 const count = this.getData('count');
                 return count.toLocaleString(locale) + (count === 1 ? ' mention' : ' mentions');
             });
+        });
+        // Also adapt existing markers after rotation or a viewport resize.
+        mobile.addEventListener('change', function () {
+            map.suspendSignalsDispatching();
+            try {
+                markerSeries.forEach(({series, diameter}) => {
+                    series.size(markerRadius(diameter));
+                    series.hovered().size(markerRadius(diameter));
+                });
+            } finally {
+                map.resumeSignalsDispatching(true);
+            }
         });
     };
 })(window);

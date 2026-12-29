@@ -100,14 +100,14 @@ EOT;
               <a class="nav-link active" aria-current="page" href="/en/">News</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-12-28/country_counts.html">Top Countries</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-12-29/country_counts.html">Top Countries</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-12-28/labels.html">Top Themes</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-12-29/labels.html">Top Themes</a>
             </li>
             
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/en/2026-12-28/c1.html">Focus: USA</a>
+              <a class="nav-link active" aria-current="page" href="/en/2026-12-29/c1.html">Focus: Malaysia</a>
             </li>
             
             <li class="nav-item">
@@ -161,14 +161,14 @@ EOT;
                <a href="/en/">News </a>
             </li>
             <li>
-              <a href="/en/2026-12-28/country_counts.html">Top Countries</a>
+              <a href="/en/2026-12-29/country_counts.html">Top Countries</a>
             </li>
             <li>
-              <a href="/en/2026-12-28/labels.html">Top Themes</a>
+              <a href="/en/2026-12-29/labels.html">Top Themes</a>
             </li>
             <li>
               
-              <a href="/en/2026-12-28/c1.html">Focus: USA</a>
+              <a href="/en/2026-12-29/c1.html">Focus: Malaysia</a>
               
             </li>
             <li>

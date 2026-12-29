@@ -98,14 +98,14 @@ EOT;
               <a class="nav-link active" aria-current="page" href="/fr/">Actus</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/fr/2026-12-28/country_counts.html">Pays</a>
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-29/country_counts.html">Pays</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/fr/2026-12-28/labels.html">Thèmes</a>
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-29/labels.html">Thèmes</a>
             </li>
             
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="/fr/2026-12-28/c1.html">Focus : États-Unis</a>
+              <a class="nav-link active" aria-current="page" href="/fr/2026-12-29/c1.html">Focus : Malaisie</a>
             </li>
             
             <li class="nav-item">
@@ -159,14 +159,14 @@ EOT;
                <a href="/fr/">Actus </a>
             </li>
             <li>
-              <a href="/fr/2026-12-28/country_counts.html">Pays</a>
+              <a href="/fr/2026-12-29/country_counts.html">Pays</a>
             </li>
             <li>
-              <a href="/fr/2026-12-28/labels.html">Thèmes</a>
+              <a href="/fr/2026-12-29/labels.html">Thèmes</a>
             </li>
             <li>
               
-              <a href="/fr/2026-12-28/c1.html">Focus : États-Unis</a>
+              <a href="/fr/2026-12-29/c1.html">Focus : Malaisie</a>
               
             </li>
             <li>
