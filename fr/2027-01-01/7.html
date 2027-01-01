@@ -1,0 +1,407 @@
+<!-- templates/detail.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>Avalanche meurtrière au Cachemire</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/assets/images/dailyscope-favicon.png">
+<link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fontawesome-5.15.4.min.css">
+<link href="/assets/css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="/assets/css/owl.theme.default.min.css">
+
+<meta name="description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:title" content="DailyScope.ai — Today’s global news signals">
+<meta property="og:description"
+      content="DailyScope.ai analyse automatiquement les actualités mondiales pour mettre en lumière les pays et thèmes les plus couverts.">
+<meta property="og:image" content="https://www.dailyscope.ai/assets/images/dailyscope-carte.jpg">
+<meta property="og:url" content="https://www.dailyscope.ai/fr/2027-01-01/7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DailyScope.ai">
+<link rel="canonical" href="https://www.dailyscope.ai/fr/2027-01-01/7">
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        page_lang: 'fr',
+        page_type: 'new_topic_detail',
+          detail_rank: '3', 
+           topic_name: 'Bilan des victimes de l’avalanche au Cachemire', 
+           article_id: '2027-01-01_7', 
+});
+    (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KL7V4FQH');
+</script>
+
+<link rel="stylesheet" href="/assets/css/pp_detailpage.css">
+<script src="/assets/js/proj4-2.3.15.js"></script>
+<script src="/assets/js/anychart-custom-build.js"></script>
+<script src="/assets/js/world.js"></script>
+<script src="/assets/js/cluster-discs.js"></script>
+ 
+</head>
+<body>
+
+<header>  
+  <div class="middle-section py-2" style="background-color:#244855;">
+      <div class="container">
+        <div class="row row-cols-1 row-cols-lg-3 align-items-center">
+            <div class="col order-3 order-lg-1"><!-- vide --></div>
+             <div class="col order-1 order-lg-2 d-flex justify-content-center align-items-center">
+                <a href="/fr/" class="logo d-table"><img src="/assets/images/logo-3-50.jpg" alt="logo"></a>
+            </div>
+            <div class="col d-flex justify-content-end align-items-center align-self-start order-2 order-lg-3">
+              <a href="https://www.facebook.com/profile.php?id=61596516433562" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="16" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+              <a href="https://www.linkedin.com/company/dailyscope-ai/" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur LinkedIn (nouvel onglet)" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="20" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+              <a href="https://x.com/dailscopeai" class="d-inline-flex align-items-center justify-content-center me-2" style="width:36px;height:36px;border:1px solid rgba(255,255,255,.65);border-radius:50%;color:#fff;text-decoration:none;" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur X (nouvel onglet)" title="X"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="24" fill="currentColor" aria-hidden="true" focusable="false"><!-- Font Awesome Free by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) --><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.8 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
+              <a id="lang-switch" href="#"><img src="/assets/images/flags/gbr.svg" style="width: 24px;height: 16px;object-fit: cover;border-radius: 2px;border: 1px solid #ddd;vertical-align: middle;" alt="English" title="English" class="flag-icon"></a>
+              <script>
+                const currentUrl = window.location.href;
+                const englishUrl = currentUrl.replace('/fr', '/en');
+                document.getElementById('lang-switch').setAttribute('href', englishUrl);
+              </script>                 
+            </div>
+        </div>
+      </div>
+
+  </div>
+</header>
+
+<div class="main-menu">
+  <nav class="navbar navbar-expand-lg navbar-light">
+
+    <div id="menu-id">
+      <div class="container">
+        <a class="navbar-brand d-block d-none" href="/fr/">Navbar</a>
+        <button class="navbar-toggler float-start" type="button" data-bs-toggle="offcanvas" href="#mobilemenu" role="button" aria-controls="offcanvasExample">
+          <span>
+            <i class="fas fa-bars"></i>
+          </span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/">Actus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2027-01-01/country_counts.html">Pays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2027-01-01/labels.html">Thèmes</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/2027-01-01/c1.html">Focus : Russie</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/about.html">A Propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/fr/contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/fr/archives">Archives</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- Total Body  -->
+<div class="header">
+    <div class="header-inner">
+        <div class="header-content">
+            <h1>Avalanche meurtrière au Cachemire</h1>
+            <div class="metadata" style="color: #666;">
+                <span style="background-color: #E64833; color: white;padding: 5px 5px;font-weight: bold; ">Bilan des victimes de l’avalanche au Cachemire</span>
+                <span>2027-01-01</span> • <span>18 articles au total</span>
+            </div><br>
+            
+            <div class="en-bref-box">
+                <span class="en-bref-title">En Bref</span>
+                <ul class="en-bref-list">
+                    
+                        <li>Une avalanche a enseveli le village isolé de Gund Gul Sheikh, au Kashmir, faisant au moins 65 morts et 25 disparus.</li>
+                    
+                        <li>Le village est resté isolé pendant une semaine, ce qui a compliqué les opérations de secours en raison des fortes chutes de neige.</li>
+                    
+                        <li>Le Panama a exprimé ses condoléances et sa solidarité aux victimes, et a salué le travail des services d’intervention d’urgence.</li>
+                    
+                    </ul>
+            </div>
+            </div>
+            
+            <div class="article-summary" style="margin-top: 20px;">
+                <img src="/illustrations/2027-01-01/2027-01-01-7.webp" alt="Avalanche meurtrière au Cachemire" class="main-image">
+                <p style="margin:0" class="chapitre">Une avalanche a enseveli le village isolé de Gund Gul Sheikh, au Cachemire administré par l’Inde, après des chutes de neige exceptionnellement abondantes. De nombreux rapports font état d’au moins 65 morts et de 25 personnes portées disparues, tandis que plusieurs récits antérieurs ou divergents faisaient état de 28 décès confirmés et d’environ 60 disparus. Le village aurait été coupé du monde pendant une semaine, et les conditions difficiles ont entravé les opérations de secours. Le Panama a exprimé ses condoléances et sa solidarité avec les communautés touchées, et a salué le travail des secouristes.</p>
+            </div>
+            <h2>Les pays qui en parlent</h2>
+        </div>
+    </div>
+</div>
+
+<div class="map-section">
+    <div id="map-container"></div>
+</div>
+
+<div class="content-wrapper">
+  <div class="clusters-container">
+    
+      <div class="cluster-section" style="color: #333; border-left-color: #72e5ac; padding: 8px 16px; border-radius: 2px;">
+        <h3 class="cluster-title">Bilan des victimes et opérations de secours après l’avalanche au Cachemire</h3>
+        <p class="cluster-description">La plupart des reportages décrivent une avalanche catastrophique dans un village isolé par la neige et font état d’un bilan d’au moins 60 à 65 morts, bien que certains récits mentionnent un bilan antérieur de 28 décès confirmés et 60 personnes portées disparues. La couverture médiatique souligne également les difficiles conditions des opérations de secours ; le rapport du Panama ajoute ses condoléances et exprime sa solidarité envers les personnes touchées.</p>
+        <div class="sources-section">
+            <button class="expand-button" onclick="toggleSources(this)">
+                Montrer les sources ▼
+            </button>
+            <div class="sources-content hidden">
+                <div class="flags-and-sources">
+                    <ul class="sources-list">
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pan.svg" alt="Panama" title="Panama" class="flag-icon">
+                            <a href="https://www.laestrella.com.pa/mundo" target="_blank" class="article-link">Une avalanche au Cachemire fait 65 morts et 25 disparus ; le Panama exprime sa solidarité</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/npl.svg" alt="Népal" title="Népal" class="flag-icon">
+                            <a href="https://ekantipur.com/world" target="_blank" class="article-link">Au moins 65 morts dans une avalanche au Cachemire</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/ken.svg" alt="Kenya" title="Kenya" class="flag-icon">
+                            <a href="https://www.standardmedia.co.ke/category/5/world" target="_blank" class="article-link">Une avalanche au Cachemire indien fait 28 morts et 60 disparus</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kwt.svg" alt="Koweït" title="Koweït" class="flag-icon">
+                            <a href="https://kuwaittimes.com/world/" target="_blank" class="article-link">Au moins 65 morts dans une avalanche au Cachemire indien, alors que la région connaît les pires chutes de neige depuis des décennies</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/pan.svg" alt="Panama" title="Panama" class="flag-icon">
+                            <a href="https://www.prensa.com/mundo/" target="_blank" class="article-link">Plus de 65 morts dans un village du Cachemire indien enseveli par une avalanche</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/omn.svg" alt="Oman" title="Oman" class="flag-icon">
+                            <a href="https://www.omanobserver.om/world" target="_blank" class="article-link">Une avalanche ensevelit un village du Cachemire : 28 morts et 60 disparus</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/lka.svg" alt="Sri Lanka" title="Sri Lanka" class="flag-icon">
+                            <a href="https://www.dailymirror.lk/world-news/213" target="_blank" class="article-link">Au moins 60 morts après qu’une avalanche a enseveli un village du Cachemire</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/mys.svg" alt="Malaisie" title="Malaisie" class="flag-icon">
+                            <a href="https://www.malaymail.com/news/world" target="_blank" class="article-link">Un garçon extrait vivant d’une avalanche au Cachemire, tandis que les secouristes recherchent 60 disparus et que 28 morts sont confirmés</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/npl.svg" alt="Népal" title="Népal" class="flag-icon">
+                            <a href="https://ekantipur.com/world" target="_blank" class="article-link">Le Cachemire frappé par les plus fortes chutes de neige en dix ans ; 60 personnes seraient mortes dans une avalanche</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/nld.svg" alt="Pays-Bas" title="Pays-Bas" class="flag-icon">
+                            <a href="https://nos.nl/" target="_blank" class="article-link">Le bilan de l’avalanche au Cachemire s’élève à 65 morts, tandis que les opérations de secours peinent</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/aus.svg" alt="Australie" title="Australie" class="flag-icon">
+                            <a href="https://www.abc.net.au/news/world" target="_blank" class="article-link">Les recherches se poursuivent après la mort de 65 personnes dans une avalanche au Cachemire indien</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/irl.svg" alt="Irlande" title="Irlande" class="flag-icon">
+                            <a href="https://www.irishtimes.com/news/world" target="_blank" class="article-link">Au moins 65 morts après qu’une avalanche a enseveli un village indien</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/lux.svg" alt="Luxembourg" title="Luxembourg" class="flag-icon">
+                            <a href="https://www.tageblatt.lu/Nachrichten/International" target="_blank" class="article-link">Une avalanche ensevelit un village au Cachemire : au moins 28 morts</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/kaz.svg" alt="Kazakhstan" title="Kazakhstan" class="flag-icon">
+                            <a href="https://tengrinews.kz/news/" target="_blank" class="article-link">Une avalanche ensevelit un village de l’Himalaya — plus de 60 morts redoutés</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/vat.svg" alt="Saint-Siège" title="Saint-Siège" class="flag-icon">
+                            <a href="https://www.vaticannews.va/it/mondo.html" target="_blank" class="article-link">Inde : une avalanche ensevelit un village au Cachemire ; au moins 65 morts</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/usa.svg" alt="États-Unis" title="États-Unis" class="flag-icon">
+                            <a href="https://edition.cnn.com/world" target="_blank" class="article-link">On craint qu’environ 60 personnes aient péri dans une avalanche au Cachemire indien, frappé par les plus fortes chutes de neige depuis des décennies</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/egy.svg" alt="Égypte" title="Égypte" class="flag-icon">
+                            <a href="https://www.egyptindependent.com/category/world/" target="_blank" class="article-link">Une soixantaine de personnes pourraient avoir péri dans une avalanche au Cachemire indien, en pleine chute de neige la plus importante depuis des décennies</a>
+                        </li>
+                        
+                        <li class="source-item">
+                            <img src="/assets/images/flags/vnm.svg" alt="Viêt Nam" title="Viêt Nam" class="flag-icon">
+                            <a href="https://tuoitre.vn/the-gioi.htm" target="_blank" class="article-link">Une avalanche ensevelit un village en Inde, faisant au moins 65 morts</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+      </div>
+    
+  </div>
+</div>
+
+<script>
+    anychart.onDocumentReady(function() {
+        var map = anychart.map();
+        var credits = map.credits();
+        credits.enabled(false);        
+        map.geoData('anychart.maps.world');
+        map.interactivity().selectionMode('none');
+        
+        // Configurer les régions non couvertes
+        map.unboundRegions()
+            .enabled(true)
+            .fill('#f0f0f0')
+            .stroke({
+                color: '#000000',
+                thickness: 0.5,
+                lineJoin: 'round'
+            });
+        map.padding([0, 0, 0, 0]);
+            
+          // Construire les données des séries dynamiquement à partir des clusters
+        var seriesData = [
+        
+            {
+                name: "Bilan des victimes et op\u00e9rations de secours apr\u00e8s l\u2019avalanche au Cachemire",
+                color: "#72e5ac",
+                data: [ {"id": "AU"},  {"id": "EG"},  {"id": "IE"},  {"id": "KE"},  {"id": "KW"},  {"id": "KZ"},  {"id": "LK"},  {"id": "LU"},  {"id": "MY"},  {"id": "NL"},  {"id": "NP"},  {"id": "OM"},  {"id": "PA"},  {"id": "US"},  {"id": "VA"},  {"id": "VN"} ]
+            }
+        
+        
+        ];
+        
+        // Créer une série pour chaque cluster
+        seriesData.forEach(function(seriesInfo) {
+            var series = map.choropleth(seriesInfo.data);
+            series.name(seriesInfo.name);
+            series.geoIdField('id');
+            series.fill(seriesInfo.color);
+            series.stroke('#000000', 0.5, 'round');
+            
+            // Configuration du hover
+            series.hovered()
+                .fill(anychart.color.lighten(seriesInfo.color, 0.2));
+            
+            // Configuration des tooltips
+            series.tooltip().format(function() {
+                // this.series.name() donne le titre du cluster, this.getData('name') le code pays
+                return this.series.name()
+            });
+        });
+        
+        addClusterDiscs(map, [{"color": "#72e5ac", "description": "La plupart des reportages d\u00e9crivent une avalanche catastrophique dans un village isol\u00e9 par la neige et font \u00e9tat d\u2019un bilan d\u2019au moins 60 \u00e0 65 morts, bien que certains r\u00e9cits mentionnent un bilan ant\u00e9rieur de 28 d\u00e9c\u00e8s confirm\u00e9s et 60 personnes port\u00e9es disparues. La couverture m\u00e9diatique souligne \u00e9galement les difficiles conditions des op\u00e9rations de secours ; le rapport du Panama ajoute ses condol\u00e9ances et exprime sa solidarit\u00e9 envers les personnes touch\u00e9es.", "pays": ["AU", "EG", "IE", "KE", "KW", "KZ", "LK", "LU", "MY", "NL", "NP", "OM", "PA", "US", "VA", "VN"], "sources": [{"country": "Panama", "flag": "/assets/images/flags/pan.svg", "link": "https://www.laestrella.com.pa/mundo", "title": "Une avalanche au Cachemire fait 65 morts et 25 disparus ; le Panama exprime sa solidarit\u00e9"}, {"country": "N\u00e9pal", "flag": "/assets/images/flags/npl.svg", "link": "https://ekantipur.com/world", "title": "Au moins 65 morts dans une avalanche au Cachemire"}, {"country": "Kenya", "flag": "/assets/images/flags/ken.svg", "link": "https://www.standardmedia.co.ke/category/5/world", "title": "Une avalanche au Cachemire indien fait 28 morts et 60 disparus"}, {"country": "Kowe\u00eft", "flag": "/assets/images/flags/kwt.svg", "link": "https://kuwaittimes.com/world/", "title": "Au moins 65 morts dans une avalanche au Cachemire indien, alors que la r\u00e9gion conna\u00eet les pires chutes de neige depuis des d\u00e9cennies"}, {"country": "Panama", "flag": "/assets/images/flags/pan.svg", "link": "https://www.prensa.com/mundo/", "title": "Plus de 65 morts dans un village du Cachemire indien enseveli par une avalanche"}, {"country": "Oman", "flag": "/assets/images/flags/omn.svg", "link": "https://www.omanobserver.om/world", "title": "Une avalanche ensevelit un village du Cachemire : 28 morts et 60 disparus"}, {"country": "Sri Lanka", "flag": "/assets/images/flags/lka.svg", "link": "https://www.dailymirror.lk/world-news/213", "title": "Au moins 60 morts apr\u00e8s qu\u2019une avalanche a enseveli un village du Cachemire"}, {"country": "Malaisie", "flag": "/assets/images/flags/mys.svg", "link": "https://www.malaymail.com/news/world", "title": "Un gar\u00e7on extrait vivant d\u2019une avalanche au Cachemire, tandis que les secouristes recherchent 60 disparus et que 28 morts sont confirm\u00e9s"}, {"country": "N\u00e9pal", "flag": "/assets/images/flags/npl.svg", "link": "https://ekantipur.com/world", "title": "Le Cachemire frapp\u00e9 par les plus fortes chutes de neige en dix ans ; 60 personnes seraient mortes dans une avalanche"}, {"country": "Pays-Bas", "flag": "/assets/images/flags/nld.svg", "link": "https://nos.nl/", "title": "Le bilan de l\u2019avalanche au Cachemire s\u2019\u00e9l\u00e8ve \u00e0 65 morts, tandis que les op\u00e9rations de secours peinent"}, {"country": "Australie", "flag": "/assets/images/flags/aus.svg", "link": "https://www.abc.net.au/news/world", "title": "Les recherches se poursuivent apr\u00e8s la mort de 65 personnes dans une avalanche au Cachemire indien"}, {"country": "Irlande", "flag": "/assets/images/flags/irl.svg", "link": "https://www.irishtimes.com/news/world", "title": "Au moins 65 morts apr\u00e8s qu\u2019une avalanche a enseveli un village indien"}, {"country": "Luxembourg", "flag": "/assets/images/flags/lux.svg", "link": "https://www.tageblatt.lu/Nachrichten/International", "title": "Une avalanche ensevelit un village au Cachemire : au moins 28 morts"}, {"country": "Kazakhstan", "flag": "/assets/images/flags/kaz.svg", "link": "https://tengrinews.kz/news/", "title": "Une avalanche ensevelit un village de l\u2019Himalaya \u2014 plus de 60 morts redout\u00e9s"}, {"country": "Saint-Si\u00e8ge", "flag": "/assets/images/flags/vat.svg", "link": "https://www.vaticannews.va/it/mondo.html", "title": "Inde : une avalanche ensevelit un village au Cachemire ; au moins 65 morts"}, {"country": "\u00c9tats-Unis", "flag": "/assets/images/flags/usa.svg", "link": "https://edition.cnn.com/world", "title": "On craint qu\u2019environ 60 personnes aient p\u00e9ri dans une avalanche au Cachemire indien, frapp\u00e9 par les plus fortes chutes de neige depuis des d\u00e9cennies"}, {"country": "\u00c9gypte", "flag": "/assets/images/flags/egy.svg", "link": "https://www.egyptindependent.com/category/world/", "title": "Une soixantaine de personnes pourraient avoir p\u00e9ri dans une avalanche au Cachemire indien, en pleine chute de neige la plus importante depuis des d\u00e9cennies"}, {"country": "Vi\u00eat Nam", "flag": "/assets/images/flags/vnm.svg", "link": "https://tuoitre.vn/the-gioi.htm", "title": "Une avalanche ensevelit un village en Inde, faisant au moins 65 morts"}], "title": "Bilan des victimes et op\u00e9rations de secours apr\u00e8s l\u2019avalanche au Cachemire"}], {}, "fr");
+
+        // Désactiver la légende
+        map.legend(false);
+        
+        // Rendre la carte
+        map.container('map-container');
+        map.draw();
+    });
+
+    function toggleSources(button) {
+        var content = button.nextElementSibling;
+        var isHidden = content.classList.contains('hidden');
+        
+        content.classList.toggle('hidden');
+        button.innerHTML = isHidden ? 'Masquer les sources ▲' : 'Montrer les sources ▼';
+    }
+</script>
+
+ <footer class="mt-5">
+  <div class="container">
+     <div class="row">
+           <div class="left-footer">
+              <p class="text-center"> 2025-2026 © DailyScope.ai |
+                <a href="/fr/privacy.html">Politique de confidentialité</a> |
+                <a href="/fr/terms.html">Mentions légales</a> |
+                <a href="https://www.facebook.com/profile.php?id=61596516433562" target="_blank" rel="noopener noreferrer" aria-label="DailyScope.ai sur Facebook (nouvel onglet)">Facebook</a>
+              </p>
+           </div>
+     </div>
+  </div>
+</footer>
+
+
+<!-- mobile menu -->
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobilemenu" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fermer"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="head-contact">
+      <a href="/fr/" class="logo-side">
+      <img src="/assets/images/logo-3-50.png" alt="logo">
+      </a>
+      
+      <div class="mobile-menu-sec mt-3">
+         <ul class="list-unstyled">
+            <li>
+               <a href="/fr/">Actus </a>
+            </li>
+            <li>
+              <a href="/fr/2027-01-01/country_counts.html">Pays</a>
+            </li>
+            <li>
+              <a href="/fr/2027-01-01/labels.html">Thèmes</a>
+            </li>
+            <li>
+              
+              <a href="/fr/2027-01-01/c1.html">Focus : Russie</a>
+              
+            </li>
+            <li>
+              <a href="/fr/about.html">A Propos</a>
+            </li>
+            <li>
+              <a href="/fr/contact.html">Contact</a>
+            </li>
+            <li>
+              <a href="/fr/archives">Archives</a>
+            </li>
+         </ul>
+      </div>
+   </div>
+  </div>
+</div>
+
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
